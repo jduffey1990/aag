@@ -45,9 +45,11 @@ It does not have its own clinic for patients to visit.
 2. **No working forms in the prototype.**
    Not even a contact form.
    Use `tel:` and `mailto:` links.
+   The anesthesia request forms are built as form screens that submit nowhere (see below).
 3. **No analytics, ad pixels or third-party trackers.**
    Healthcare site.
    Ask before adding any external script.
+   Two embeds from the current site are approved: the YouTube informational video on For Patients, loaded only when the visitor clicks, from `youtube-nocookie.com`, and the Google Map on Contact Us, lazy-loaded.
 4. **Forms and payments are links to Curve.**
    The practice runs Curve Dental.
    Curve's Smart Forms and payment tools handle both.
@@ -73,9 +75,10 @@ It does not have its own clinic for patients to visit.
 - Home
 - Meet the Team (one profile per person)
 - For Professionals
-  - Anesthesia Request Form (placeholder page only, see below)
+  - Anesthesia Request Form, 2026 and 2027 (see below)
   - Adult Patient Selection
   - Pediatric Patient Selection
+  - Sick Child Flowchart (see below)
 - For Patients
   - Payments (link to Curve)
   - Before and After Anesthesia Instructions
@@ -85,6 +88,9 @@ It does not have its own clinic for patients to visit.
 - Spanish: Instrucciones Pre Anestesia, Instrucciones Post Anestesia, Consentimiento Informado De Anestesia, Preguntas Frecuentes
 - Contact Us
 
+On the current site, For Patients and For Professionals are pages with their own content, not only menu headers.
+`/home/home` is a duplicate of Home and is not carried over.
+
 New page to add: **"You're scheduled, what happens next"**, a single patient path that leads to forms, instructions and payment in order.
 
 ## Practice facts
@@ -92,16 +98,34 @@ New page to add: **"You're scheduled, what happens next"**, a single patient pat
 - Name: Altitude Anesthesia Group
 - Address: 5600 W. 44th Ave, Suite 200, Denver, CO 80212
 - Phone: 720-500-3504
+- Fax: 720-548-6729
+- Email: info@altitudeanesthesia.com
 - Areas served: Denver metro, Boulder, Golden, Colorado Springs, Fort Collins, Aurora
 - Team listed on the current site: Dr. Ryen Birkinbine, Dr. Taylor Gordon, Dr. Shaheen Moezzi, Dr. James Villalon, Dr. Sujin Yi, Serina King, Claudia Merjil.
-  Roles for Serina King and Claudia Merjil are not stated on the site.
-  Do not guess.
+  Their profiles state Serina King's role as Director of Operations and Claudia Merjil's as Practice Manager.
+  Take every other role and credential from the mirrored profile pages in `reference/`, and do not guess where one is not stated.
 
 ## Anesthesia request form (referring dentists)
 
 This is how cases reach the practice, so the page matters.
 Referring dentists are not Curve patients, and the form includes patient details, so it will run on a HIPAA-compliant forms vendor chosen later.
-In the prototype: a page that explains the process, with a disabled "Request a case" button and a phone number.
+The current site offers two PDFs, one for cases in 2026 and one for 2027.
+In the prototype: each becomes a digital form screen with the same fields and wording as its PDF, and the PDF stays available as a download.
+The form has no `action`, sends nothing over the network, stores nothing, and its submit button is disabled with a note that online submission is coming and a phone number.
+Keep it to the barest placeholder: plain inputs, with no validation, conditional logic, save or autofill behavior, because the vendor's form will replace it.
+Wiring it to the vendor is not prototype work.
+
+## PDF-sourced pages
+
+On the current site, 16 pages are embedded PDFs with no HTML text.
+The PDFs are in `reference/assets/pdfs/` and their extracted text is in `reference/assets/pdf-text/`.
+
+- Instructions, informed consent, FAQ, privacy policy and patient selection, in English and Spanish, become real HTML pages from the PDF text, each with its original PDF as a download.
+  The word-for-word check diffs these pages against the PDF text.
+- Several PDFs are laid out as tables, so the reading-order `.txt` separates row labels from their text.
+  Read the `.layout.txt` file and the PDF itself to pair them correctly.
+- The Sick Child Flowchart becomes a click-through flowchart, with the PDF as a download.
+  Its branches cannot be recovered from the extracted text, so build it from the rendered PDF, keep every question and outcome word for word, and list every path for Jordan to check against the PDF.
 
 ## Quality bar
 
@@ -128,7 +152,7 @@ In the prototype: a page that explains the process, with a disabled "Request a c
 
 ## Order of work
 
-1. Mirror the current site.
+1. Mirror the current site (done 2026-11-30, re-run with `node scripts/mirror.mjs` then `sh scripts/pdf-text.sh`, which needs `brew install poppler`).
    One Sonnet agent writes and runs a fetch script that saves every page into `reference/`: raw HTML, a clean text extract, images, the downloadable PDF forms, and a manifest of URL, fetch date and hash.
    If the PDFs are Drive embeds that plain fetching cannot reach, fall back to a headless browser.
    `reference/` sits outside the Astro build and never ships.
