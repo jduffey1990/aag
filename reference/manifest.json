@@ -1,0 +1,2110 @@
+{
+  "generated_at": "2026-11-30T21:24:28.977Z",
+  "root_url": "https://sites.google.com/altitudeanesthesia.com/home",
+  "script": "scripts/mirror.mjs",
+  "pages": [
+    {
+      "slug": "contact-us",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/contact-us",
+      "title": "Altitude Anesthesia - Contact Us",
+      "language": "en",
+      "word_count": 102,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "for-patients",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients",
+      "title": "Altitude Anesthesia - For Patients",
+      "language": "en",
+      "word_count": 107,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "for-patients__after-anesthesia-instructions",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/after-anesthesia-instructions",
+      "title": "Altitude Anesthesia - After Anesthesia Instructions",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-patients__before-anesthesia-instructions",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/before-anesthesia-instructions",
+      "title": "Altitude Anesthesia - Before Anesthesia Instructions",
+      "language": "en",
+      "word_count": 11,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-patients__consentimiento-informado-de-anestesia",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/consentimiento-informado-de-anestesia",
+      "title": "Altitude Anesthesia - Consentimiento Informado De Anestesia",
+      "language": "es",
+      "word_count": 11,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-patients__faq",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/faq",
+      "title": "Altitude Anesthesia - FAQ",
+      "language": "en",
+      "word_count": 7,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-patients__informed-consent",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/informed-consent",
+      "title": "Altitude Anesthesia - Informed Consent",
+      "language": "en",
+      "word_count": 9,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-patients__instrucciones-post-anestesia",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/instrucciones-post-anestesia",
+      "title": "Altitude Anesthesia - Instrucciones Post Anestesia",
+      "language": "es",
+      "word_count": 13,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-patients__instrucciones-pre-anestesia",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/instrucciones-pre-anestesia",
+      "title": "Altitude Anesthesia - Instrucciones Pre Anestesia",
+      "language": "es",
+      "word_count": 11,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-patients__patient-privacy-policy",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/patient-privacy-policy",
+      "title": "Altitude Anesthesia - Patient Privacy Policy",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-patients__payments",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/payments",
+      "title": "Altitude Anesthesia - Payments",
+      "language": "en",
+      "word_count": 45,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "for-patients__preguntas-frecuentes",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/preguntas-frecuentes",
+      "title": "Altitude Anesthesia - Preguntas Frecuentes",
+      "language": "es",
+      "word_count": 9,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-professionals",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals",
+      "title": "Altitude Anesthesia - For Professionals",
+      "language": "en",
+      "word_count": 401,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "for-professionals__2026-anesthesia-request-form-for-cases-occurring-in-2026",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/2026-anesthesia-request-form-for-cases-occurring-in-2026",
+      "title": "Altitude Anesthesia - 2026 Anesthesia Request Form (for cases occurring in 2026)",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-professionals__2027-anesthesia-request-form",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/2027-anesthesia-request-form",
+      "title": "Altitude Anesthesia - 2027 Anesthesia Request Form",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-professionals__adult-patient-selection",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/adult-patient-selection",
+      "title": "Altitude Anesthesia - Adult Patient Selection",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-professionals__pediatric-patient-selection",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/pediatric-patient-selection",
+      "title": "Altitude Anesthesia - Pediatric Patient Selection",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "for-professionals__sick-child-flowchart",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/sick-child-flowchart",
+      "title": "Altitude Anesthesia - Sick Child Flowchart",
+      "language": "en",
+      "word_count": 11,
+      "content_source": "pdf-embed-only"
+    },
+    {
+      "slug": "home",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home",
+      "title": "Altitude Anesthesia",
+      "language": "en",
+      "word_count": 163,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "home__home",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/home",
+      "title": "Altitude Anesthesia",
+      "language": "en",
+      "word_count": 163,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "meet-the-team",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team",
+      "title": "Altitude Anesthesia - Meet the Team",
+      "language": "en",
+      "word_count": 93,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "meet-the-team__claudia-merjil",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/claudia-merjil",
+      "title": "Altitude Anesthesia - Claudia Merjil",
+      "language": "en",
+      "word_count": 52,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "meet-the-team__dr-james-villalon",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-james-villalon",
+      "title": "Altitude Anesthesia - Dr. James Villalon",
+      "language": "en",
+      "word_count": 161,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "meet-the-team__dr-ryen-birkinbine",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-ryen-birkinbine",
+      "title": "Altitude Anesthesia - Dr. Ryen Birkinbine",
+      "language": "en",
+      "word_count": 289,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "meet-the-team__dr-shaheen-moezzi",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-shaheen-moezzi",
+      "title": "Altitude Anesthesia - Dr. Shaheen Moezzi",
+      "language": "en",
+      "word_count": 177,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "meet-the-team__dr-sujin-yi",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-sujin-yi",
+      "title": "Altitude Anesthesia - Dr. Sujin Yi",
+      "language": "en",
+      "word_count": 222,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "meet-the-team__dr-taylor-gordon",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-taylor-gordon",
+      "title": "Altitude Anesthesia - Dr. Taylor Gordon",
+      "language": "en",
+      "word_count": 204,
+      "content_source": "html-text"
+    },
+    {
+      "slug": "meet-the-team__serina-king",
+      "url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/serina-king",
+      "title": "Altitude Anesthesia - Serina King",
+      "language": "en",
+      "word_count": 91,
+      "content_source": "html-text"
+    }
+  ],
+  "site_map_check": {
+    "missing_from_site": [],
+    "found_not_in_site_map": [
+      "for-professionals__sick-child-flowchart",
+      "home__home"
+    ],
+    "notes": {
+      "home__home": "served at /home/home; compare content.md to home"
+    }
+  },
+  "failures": [
+    {
+      "kind": "pdf",
+      "url": "https://drive.google.com/uc?export=download&id=0BzKoVwvexVATejBPM0U3TFl6czA",
+      "status": 200,
+      "error": "not a PDF (HTTP 200, final URL host accounts.google.com, text/html; charset=utf-8, first bytes \"<!doctype ht\")"
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/images/contact-us--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQc0r3G7pXw2S7sJPzFUZdOfD8EpW3DDB3tqRZkAa8e_JONXpTwibXMDNb7eQlU_wyaeua7JPgyJ8o3_5G3ePaHIH3lL78uyE1G9mDoIHqGV5xeDY-1Qam-hYGzutd4uTJNEIw7lp7CkpZMHMMEjg6rr5HLSgPQo0Q2QycCGKUNCxy4P-x91aVzfC2VlOtna8fN_up_0IJWZs2VZA33I8CXCr-L2oXxvU6UyG8iNAs8=s0",
+      "content_type": "image/jpeg",
+      "bytes": 93925,
+      "sha256": "2694748d5957ba6ef7efdd9d9781c3fc58192d52a1f4335ef0d9ddab5bf7473c",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/home--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeI4EFlFzISI5OMSccpjCt_5lYsticf9e6dP9s7ieZbSJoJwKF4DaqHS2ztJozUJOQ0Xuta2w4Asn0NZVP4KlvWtVRwKPckLCGMKiesL80HoEXbPrzgyTZib4zj2jo4uy7xTBUWhtPPl0i25_Mu6lctfvmxaWswy-3gxBLK_WMY7eeo1P6umxgPXdrmguFqhciP-lqh_RGK1uvrYHjlsuqVnm1s2zkaqiZl1rMlWto=s0",
+      "content_type": "image/jpeg",
+      "bytes": 228338,
+      "sha256": "da5e0ab4d098ed7ee622bc0dcad765b953e5f217ddd2165bd1a10c58a8137673",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/home--2.png",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdqwQm_qnWu37aLEBj2f-39Qoy13toqf0U7iL98U0dHf6JiPWBfganNW05I34kZVpQWu9pXM4ajYEkS6KoLfo-nQeVMw6DKMQMVB9tLWMM11idscH1YZHoZ31lJnXhqlZM3qFth0VN0Vdyw9GcXLGdTUETKheW_tHri3fckRNI7rO5Kes3cd-NRVIKR_3Aw9sc_nPcRRkEUN3QBlpkkfQGCIJhzuavM_ksWmN_xJ7M=s0",
+      "content_type": "image/png",
+      "bytes": 26039,
+      "sha256": "7424f383438f4cd8a162521aa99e2d0b1f74cfc07f42242e57e727dfafff4d7d",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team__claudia-merjil--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeAu05BMSvQf5jOQ4sD8DGwsOYvPzmgS-5yaLa9Z6Gfoqgc6AxH82RIEOUTAFh0tOV0gC4MzeavwI7CKkkGsYzcUYvSmpUH2PTJuRyY38yh8KlOpKrqhx7ziR0-tTKfqe25ltNY62I6jFb8Qz_oBWZYdeFb-0aPA0vGUHGmyH6cMQjVlmyK2t9IFmj_S16nqgwxyonDY58iugVdAnYoRX2VPWELY06YdOh5lFph=s0",
+      "content_type": "image/jpeg",
+      "bytes": 829886,
+      "sha256": "b241e73b609f67adc4fc15cee818d4e615923026907cf583fa41d63757b35578",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team__dr-james-villalon--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdC1Rb1AaZgn3qI5urGzSWuAaDpHo854btUyaGZLaxKmDAG_yJBgR30h-1S9dyzeOxZEtBf6tWZEiOP0AGplkVDgi_SySv7_dtJSYUUIg0HGZqVHSSgP9srNVkoHLaHtatDujvRos8GDZbDfw0jHx5dNmUTzlCFSpukvdvBsEGf_muBHXUVH0hNqAenRVm7duqiVUQpgEkZxv39gGCauY2F_A2QVPpGe4bH2QUf=s0",
+      "content_type": "image/jpeg",
+      "bytes": 308406,
+      "sha256": "e51ebb4efb017ee2e9ee696124bb5cc1c4a83a39ca8fc3017c819ddd62e43d20",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team__dr-ryen-birkinbine--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQc8bHdGeePfEjDyL0A2v0dp1i2K11T6YximrRI2IXl_xBPl7zuFjSLGpk3xdANqljZebmGKiLNe427XLFm4KC4T9GwgpG18GJ6jl_y9C_kEioGhzNBUjY4J2JFhOP0d1wLvmdr99r4OUQvaqQAjvzXkDsniTTRqcCAnT5vOum-rnxz6HQ5x6uJDBg_AsDZhsC1WwxDrcjzQS6JH4r_zVtuOS83rPX49sBA-gB_Y=s0",
+      "content_type": "image/jpeg",
+      "bytes": 1173697,
+      "sha256": "03325affe518f70d8320d0cdb115fcb926e1eca6663ca48f382751d8f62c4a3d",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team__dr-shaheen-moezzi--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQfsif1AgxcxOdYuClthNCfbYtIIwWYJYzSkvlq9W2ke2Kr4H89SqYvefw8DpFwiEgdBdX7YKtLgcdoUKKSiBIX3KImP89p3Jm2kY2_qHcxuN6hDtRgyyCIVYn6pY6FWW5ePD7POPTQwxCJ6NMhY5PKA04HUYCj1_oaV54jxHyQKL_8M3Y29AHDMHR8jJXnFqcCNAho5ZX7rznS_2uXwpP4G2f9_7UModz9hZldu=s0",
+      "content_type": "image/jpeg",
+      "bytes": 2007628,
+      "sha256": "f7ee203d8b0045b6ca188ab11156ba09cd34010514d66ceeec3cdd27ad072d0b",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team__dr-sujin-yi--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQde22pX2HwK9UmnTJhQ0v1kMeaKktMkycan1FJojvwSDIEfaHd39E9M_p0k5jFn7d8RYSI3-eE0ikoHD_oBnVn36SKXg6a8pSV7OfZPEVgLLi3nwVyS3r5j1-f-xgkuFs7TQm8NIHxdg77QJbNfLasWSrNYGydBwAWkFE2DNJ9KP7im4oxFjrB76I3C-bU=s0",
+      "content_type": "image/jpeg",
+      "bytes": 589882,
+      "sha256": "5ed7c1beccbe486fd50f8d5af34e929c02ad467b503b769ba5afde2d6a0e117f",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team__dr-taylor-gordon--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeASBvwfXGhmK7aqxeMcpMWz9HwXtUvlIhQLHLv0_f_kTDisoG5aoFo42uRrYN0pzM9-5D3xczIQ8Fv6LlzjN6Zmmg0bbw5vE_-uR8so6nsTeWLyWdHv__T0hF8UiBUdJgh8ltNTasz1pqzx2Ednt44Mf5N0PG_AG9kd3QSOgcPILNkKVQzih6kIeSPjaeqEUIOdZzy-8fRvt3x8DyQfTY8ebCCQzkBGSN0ivGN=s0",
+      "content_type": "image/jpeg",
+      "bytes": 1926109,
+      "sha256": "59eaff127ccbe4f893e4077289d67ae77da6cf32b60766181d1545460882c726",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team__serina-king--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQfQjv2e3QqMkUHV_FabLoM5QBBdTgp0Xsoi1njBUptbMGKqKQ6uIJCHxDnCKMJvjM44g9BZhqUU5bb1c8VDLErZ5GGka2rRggXOsvOGcWnETsRoMUOL-CaAIt1piC05_uUZ3sDehk-_3sxsQJEjirNMLg3HFGeOaGT-llX_KDMXZF3mylUk_oXVxEidMn_77xUfmT19mi3r4FpGjCt4xZQfttJ6IcP548M2Vd4--0U=s0",
+      "content_type": "image/jpeg",
+      "bytes": 392164,
+      "sha256": "908109e202c0fb6160e0da0ccd80e93dc751ab37885888f051ed70a13bd72f95",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team--1.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcbay-vjTO7bBxOStsIIZy3TpofHK0bWD-iTTjqPWh8GSp6nkOFcU2CtHXv0fmsli3Jet9yhdieyjZ2zOvM_eaHnScmsFNlcwu76lqSbRo7bi6mynYg1iXHuFvhgphOy5MgafVYfx_UPvwEUJfzKq8DgC33J-D3AEc1SG3c3SSLhn51_cEKKVzmF0Tvcte0BCdfrTFMOY7GmnsBGdtIywzGSeMTHDDAXHdPDNk3ITY=s0",
+      "content_type": "image/jpeg",
+      "bytes": 119202,
+      "sha256": "67021bd2897d1a876b906c4c2d8875945ad9aadad7368aa73df452650e85943e",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team--2.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdHjmEg8YxNZ3gLboKAS5Dvq-IIgWNxzM_hhxwFt1zSdnftFInfJpUCZ1e0oLcqYvPK85F29Rlwa3ianjY0PBHEQ8r1h8LpCCg36pCn0Z-5YC7x4uVbI5Uz2jO9BcNEcNkJc-r5SgYvwV8pAqhTbUGtY6f7otYgAaJVEvxQ1UXOX6EjQ-QTWcql6Zrabk9pqbZVwcegc0EYdfkXA5YAWRKWDTSG72e2a3a3kCkU=s0",
+      "content_type": "image/jpeg",
+      "bytes": 595109,
+      "sha256": "8e1a64601714feb48862420b02ba58a23b64578558a2f4e8ba5d64ad8d055586",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team--3.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeMLBZh5vzxxg-Z7Ii6Rgy_pGQLH3SQs3cRS4e9Bdgt4L4MJHK6eST9hnH_4Xd1PeUxFspoV1b7JKwpBz-ldl7DeVktEqAkS-U3UbP5jXaG4inI5LK0CtAoWCdNo9Mdg7kjwTUBp0Rgqgnx1n08E2dheA8ss84HCx8btAdSJP7dS5qj_gOenuw38EkiLSsMspJ7PfvniczhPEc1R6nCiDU72f2Ue033yQ63P95RrM4=s0",
+      "content_type": "image/jpeg",
+      "bytes": 187303,
+      "sha256": "183d14ed410ac897cf72b2db4d5bef2d99618688e46e7b6cdb6d5903408f79a2",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team--4.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeCa_CzHKiR-OjjSa4Eh0rz7hpNWsfj-6yOBSx3WIQHgJ7ciTk_mUK5wc6mkeAnCAvvcX52lkd2fNCe8uCnYdaRAxXhD0_8LETrar-Mrtv6cxWZwyFFxjD98ZdAHcZT-mbpDdfgM96NY0WaIQa7v5vdLS0dllnguPAqTxXviPZVi9IBbzHDTCrwbdvTjcs138Tt59GymgSo9EcXOoQxidXNRk1mYTTlle1FQUf8B7g=s0",
+      "content_type": "image/jpeg",
+      "bytes": 561207,
+      "sha256": "b4e77a31d0c850a8a5c7a0c06f6a317e4eae713ea06f03ecfcab015947f5e926",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team--5.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcR6KzgWk4BXmKm-669VOz8g1cyEsqA-3UNRp-U5dAvlPXbwi3pCFIatWm1wvB_pkftN6_k7NUtemSSbpimPIEBaDzNNGeYlqTGFnPHP6Dizl9fPvXkaNvvUGgh5cDCEKrU8WBZdqtaNLEVkHkmUjZWDi_MhXlEDzkdWz4m2NxyVK0l_lOwFX2QgmFfwZK2RtcqSMtFCtMC701-ssYvpjHo0NHdeyZRNrYGk73W=s0",
+      "content_type": "image/jpeg",
+      "bytes": 258595,
+      "sha256": "84365647ec76001159cba1b743d68a257a861a1033760baa8382f8b17595b647",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team--6.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcVkx5J6udRmUNHcaU_O9rYksZiQ8-l9Ce0kOu6k2G0X9QayU7u7-j4qmKeSt7PUFIld4VvFifksEb_mtaCM9FW56FJDsqshR_Obfr4Qy9qgOKO9GNxplhNqBsOyrtKMei4opYQpySKApg8f7Ap_XNjXwIqts29pRO88tTDg0RDyTOVtGDsyG51M8mzQVaepXV0J-ybhfAOH7Kg_biHb5tFoQlrMEJqgtHi6Kb-ZV0=s0",
+      "content_type": "image/jpeg",
+      "bytes": 268904,
+      "sha256": "b26f8eefc0382edc32706af70c2db3874f71804f83f6c0d0b7d184d101fbc2ce",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team--7.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQe22bsIia_0cIWlRNIym98NICdYnUistwvjEujQjuRWYvYW8eeSeyxtH4Hx2Brw0c-YVKgBvj4__4DDMTOa0vq19geBn3MGu8g2EDYKZolY_SFlqRHAU2p3KC_yNhyT8rvpXZRHqodz8iTpStcCvWx-UJ3vXhntxX1YkzKXGAj-ciEGwVGCqdrL3P5yFHlSowD3Oe8T6zn32-BspDWU5JzRU-D_STkO71Rnk_ZFOow=s0",
+      "content_type": "image/jpeg",
+      "bytes": 308263,
+      "sha256": "5a16012467b8c91468088c4fb515f51e1f5e98a3461f034d9a7b58c188fefcf5",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/meet-the-team--8.jpg",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdHIp3uZXzIpAwt1_O6O8mns5lPIi9NU9JYrIwGsLg7DXi45eUEgJVnpvh6LzkOvkZJwvi8NaNXs7pcg9nscz9ZzFMZZb_HA7vaaX_c52EsMynobpZnGQzndlOlIhEYoMa8tHu3rUYJMyB20AGDIKytTJXx6eWBWum3AuKrSZIjk01SGS4--orZrY-RF_iYZgke2wmzTyuLBCNZOPV1TW0sWaHVWZY4AUwrHRpa=s0",
+      "content_type": "image/jpeg",
+      "bytes": 617054,
+      "sha256": "20833476478e3616cc1fb3f9d8049be5dc84072adfc8abf94b4b881c745979a6",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w1280"
+    },
+    {
+      "path": "assets/images/site-chrome--1.png",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=s0",
+      "content_type": "image/png",
+      "bytes": 27252,
+      "sha256": "627fa060805698b56f4afdbd9c5ff3336a21772b5a0d7697e3e226f4473912f9",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "image",
+      "served_suffix": "=w16383"
+    },
+    {
+      "path": "assets/pdfs/2027 Anesthesia Request Form.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1igKbULHugsygLQQerdRlaJxFqRvcVy5K",
+      "content_type": "application/octet-stream",
+      "bytes": 2424228,
+      "sha256": "66c71d3df8fa1da5e4b17bd150673e75a004e8056aaf1c9c47183b52ae1c05b9",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1igKbULHugsygLQQerdRlaJxFqRvcVy5K",
+      "original_names": [
+        "2027 Anesthesia Request Form.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"2027 Anesthesia Request Form.pdf\""
+    },
+    {
+      "path": "assets/pdfs/AAG Patient Privacy Policy.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1MFGxXsDz3BX8V-qACNQJwrFyAG43IJYr",
+      "content_type": "application/octet-stream",
+      "bytes": 55108,
+      "sha256": "b43431600eda2858831de85cd543c0733fa80016f4a48b8bbbcb2deda73ef363",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1MFGxXsDz3BX8V-qACNQJwrFyAG43IJYr",
+      "original_names": [
+        "AAG Patient Privacy Policy.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"AAG Patient Privacy Policy.pdf\""
+    },
+    {
+      "path": "assets/pdfs/ADULT Patient Selection Criteria.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1E6iiS3GAEGUvuz6sHRCGKevhzYAzIoFS",
+      "content_type": "application/octet-stream",
+      "bytes": 77606,
+      "sha256": "f1311298fa6a23e19730985733b3f8c8c28669b46c0f75a43f53f42dd4b86e17",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1E6iiS3GAEGUvuz6sHRCGKevhzYAzIoFS",
+      "original_names": [
+        "ADULT Patient Selection Criteria.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"ADULT Patient Selection Criteria.pdf\""
+    },
+    {
+      "path": "assets/pdfs/Anesthesia Request Form 2026.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1TXbHbqlIHmVhgIDsWgglxvM8cx0GKM8U",
+      "content_type": "application/octet-stream",
+      "bytes": 1253089,
+      "sha256": "cefa0d89a36db0609fa422ea484953b3cbfb2f12b8bf20826d8c331167b7d619",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1TXbHbqlIHmVhgIDsWgglxvM8cx0GKM8U",
+      "original_names": [
+        "Anesthesia Request Form 2026.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"Anesthesia Request Form 2026.pdf\""
+    },
+    {
+      "path": "assets/pdfs/Consent Form.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1IpNsXcQ2BGiYyDbw-UKQkHYsgm-QQFtK",
+      "content_type": "application/octet-stream",
+      "bytes": 89908,
+      "sha256": "efa4f413d298cb56aabf5d7cbe699d8b9472e1d9d47c62d1694b1d9309d58e7c",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1IpNsXcQ2BGiYyDbw-UKQkHYsgm-QQFtK",
+      "original_names": [
+        "Consent Form.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"Consent Form.pdf\""
+    },
+    {
+      "path": "assets/pdfs/FAQ.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1LrB72YJqc2c0Vy9T07Vb4NogDHQ_Z0Zv",
+      "content_type": "application/octet-stream",
+      "bytes": 83548,
+      "sha256": "148e861fabbaf9e1dcf2d2bebbbea63786c4309973aff7f2c1cd435b438d01a2",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1LrB72YJqc2c0Vy9T07Vb4NogDHQ_Z0Zv",
+      "original_names": [
+        "FAQ.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"FAQ.pdf\""
+    },
+    {
+      "path": "assets/pdfs/Instrucciones Post Anestesia 2026.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=16FY6dn2RVdFxTjVLBs5bGpl8VP03F-4s",
+      "content_type": "application/octet-stream",
+      "bytes": 196407,
+      "sha256": "577f355529f6bbfcb73ff1ac2063bd154d5f610c3922833d31064337032288d1",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "16FY6dn2RVdFxTjVLBs5bGpl8VP03F-4s",
+      "original_names": [
+        "Instrucciones Post Anestesia 2026.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"Instrucciones Post Anestesia 2026.pdf\""
+    },
+    {
+      "path": "assets/pdfs/PEDIATRIC Patient Selection Criteria.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1Wcp6IKIuNDgPAknHAFXATAjqHv7k3XVc",
+      "content_type": "application/octet-stream",
+      "bytes": 108079,
+      "sha256": "dc014a7515fb0e9c51a9f89c2a6b06730de71abc9a3957e6570f7726398e52fb",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1Wcp6IKIuNDgPAknHAFXATAjqHv7k3XVc",
+      "original_names": [
+        "PEDIATRIC Patient Selection Criteria.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"PEDIATRIC Patient Selection Criteria.pdf\""
+    },
+    {
+      "path": "assets/pdfs/Post Anes Instructions 2026.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1ZNqCl7fjwQ5KNL9csWaGf_9X2KSgGUIK",
+      "content_type": "application/octet-stream",
+      "bytes": 224348,
+      "sha256": "9407984e1ee8af276c52fcaacfc7de75ea163d866b3c13f9096d154e7929d08d",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1ZNqCl7fjwQ5KNL9csWaGf_9X2KSgGUIK",
+      "original_names": [
+        "Post Anes Instructions 2026.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"Post Anes Instructions 2026.pdf\""
+    },
+    {
+      "path": "assets/pdfs/Pre Anesthesia Instructions.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1ZWVERMNziMvz9VqhtEGwEcuCXe0vngJD",
+      "content_type": "application/octet-stream",
+      "bytes": 101829,
+      "sha256": "1534f7537af6c2369e826016a5d3621ce038f9f5ac4a77e8fc3c4ba77393dada",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1ZWVERMNziMvz9VqhtEGwEcuCXe0vngJD",
+      "original_names": [
+        "Pre Anesthesia Instructions.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"Pre Anesthesia Instructions.pdf\""
+    },
+    {
+      "path": "assets/pdfs/Sick Child Flowchart.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1DETkMym40lE8K3Y6FBvivBjJ76_4RNWT",
+      "content_type": "application/octet-stream",
+      "bytes": 62586,
+      "sha256": "c9a68f2d83c6be518c354819ba0a582ee6ce6850c32ce5844c671a50382c3a37",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1DETkMym40lE8K3Y6FBvivBjJ76_4RNWT",
+      "original_names": [
+        "Sick Child Flowchart.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"Sick Child Flowchart.pdf\""
+    },
+    {
+      "path": "assets/pdfs/Spanish consent Form.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1_x4n7jxqfVmC9G70OILaNVV_2mubdLfT",
+      "content_type": "application/octet-stream",
+      "bytes": 89339,
+      "sha256": "f316bb6a2938bf3310076fb9d3d26949806fa07f3b8f3d98be06fc0b2f0dbb8b",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1_x4n7jxqfVmC9G70OILaNVV_2mubdLfT",
+      "original_names": [
+        "Spanish consent Form.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"Spanish consent Form.pdf\""
+    },
+    {
+      "path": "assets/pdfs/Spanish FAQ.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1zoUSxTh9cz3a4lCWhy86hhUhBFSHwEWV",
+      "content_type": "application/octet-stream",
+      "bytes": 82115,
+      "sha256": "96755f04e076546de4ad9e543e176d6b966c5572af487e2982889a083a906e2f",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1zoUSxTh9cz3a4lCWhy86hhUhBFSHwEWV",
+      "original_names": [
+        "Spanish FAQ.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"Spanish FAQ.pdf\""
+    },
+    {
+      "path": "assets/pdfs/Spanish Pre-Op Instructions.pdf",
+      "source_url": "https://drive.google.com/uc?export=download&id=1beo4_OSkGt4ApYRHU0a2UgifV-Dl-DhY",
+      "content_type": "application/octet-stream",
+      "bytes": 104312,
+      "sha256": "5e680a5e322ee31f5d1579c1bf0df941feb8b4fb82e93b9cd413974e044cada5",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "pdf",
+      "drive_id": "1beo4_OSkGt4ApYRHU0a2UgifV-Dl-DhY",
+      "original_names": [
+        "Spanish Pre-Op Instructions.pdf"
+      ],
+      "content_disposition": "attachment; filename=\"Spanish Pre-Op Instructions.pdf\""
+    },
+    {
+      "path": null,
+      "source_url": "https://drive.google.com/uc?export=download&id=0BzKoVwvexVATejBPM0U3TFl6czA",
+      "status": "missing",
+      "kind": "pdf",
+      "drive_id": "0BzKoVwvexVATejBPM0U3TFl6czA",
+      "note": "not a PDF (HTTP 200, final URL host accounts.google.com, text/html; charset=utf-8, first bytes \"<!doctype ht\")"
+    },
+    {
+      "path": "pages/contact-us/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/contact-us",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 912,
+      "sha256": "ac5e421c0bd4c656307c6499ce5c3f10b8dbbd071581a8ff54470d430b715c45",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "contact-us",
+      "title": "Altitude Anesthesia - Contact Us",
+      "language": "en",
+      "word_count": 102,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQc0r3G7pXw2S7sJPzFUZdOfD8EpW3DDB3tqRZkAa8e_JONXpTwibXMDNb7eQlU_wyaeua7JPgyJ8o3_5G3ePaHIH3lL78uyE1G9mDoIHqGV5xeDY-1Qam-hYGzutd4uTJNEIw7lp7CkpZMHMMEjg6rr5HLSgPQo0Q2QycCGKUNCxy4P-x91aVzfC2VlOtna8fN_up_0IJWZs2VZA33I8CXCr-L2oXxvU6UyG8iNAs8=w1280",
+          "local": "assets/images/contact-us--1.jpg",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [],
+      "embeds": [
+        {
+          "kind": "iframe",
+          "url": "https://maps-api-ssl.google.com/maps?hl=en-US&ll=39.775987,-105.058083&output=embed&q=5600+W+44th+Ave+suite+200,+Denver,+CO+80212,+USA+(5600+W+44th+Ave+suite+200)&z=16",
+          "label": "Map, 5600 W 44th Ave suite 200"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/contact-us/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/contact-us",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 168008,
+      "sha256": "42d13cb98ae8aecece9eebf7dc46468b273918a33a53132bb9b88bf8d11d76ba",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "contact-us",
+      "title": "Altitude Anesthesia - Contact Us",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-patients__after-anesthesia-instructions/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/after-anesthesia-instructions",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 187,
+      "sha256": "f7042abc20b6bf0e26050a87f44b7c26a48d18395d15f39f47f28fb8dafb068a",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__after-anesthesia-instructions",
+      "title": "Altitude Anesthesia - After Anesthesia Instructions",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1ZNqCl7fjwQ5KNL9csWaGf_9X2KSgGUIK",
+          "local": "assets/pdfs/Post Anes Instructions 2026.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1ZNqCl7fjwQ5KNL9csWaGf_9X2KSgGUIK",
+          "label": "Post Anes Instructions 2026.pdf",
+          "open_url": "https://drive.google.com/open?id=1ZNqCl7fjwQ5KNL9csWaGf_9X2KSgGUIK",
+          "download_url": "https://drive.google.com/uc?id=1ZNqCl7fjwQ5KNL9csWaGf_9X2KSgGUIK&export=download",
+          "preview_url": "https://drive.google.com/file/d/1ZNqCl7fjwQ5KNL9csWaGf_9X2KSgGUIK/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__after-anesthesia-instructions/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/after-anesthesia-instructions",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 155004,
+      "sha256": "ebd783fc96cfe52a26339b4cc4ead35ff8f8e48f4007637d31378274c3e999ed",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__after-anesthesia-instructions",
+      "title": "Altitude Anesthesia - After Anesthesia Instructions",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-patients__before-anesthesia-instructions/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/before-anesthesia-instructions",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 187,
+      "sha256": "dd04ae8df8e0d04125c8cdcca487f9447cd219f733c89ce805c2eb87fb70ddcd",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__before-anesthesia-instructions",
+      "title": "Altitude Anesthesia - Before Anesthesia Instructions",
+      "language": "en",
+      "word_count": 11,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1ZWVERMNziMvz9VqhtEGwEcuCXe0vngJD",
+          "local": "assets/pdfs/Pre Anesthesia Instructions.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1ZWVERMNziMvz9VqhtEGwEcuCXe0vngJD",
+          "label": "Pre Anesthesia Instructions.pdf",
+          "open_url": "https://drive.google.com/open?id=1ZWVERMNziMvz9VqhtEGwEcuCXe0vngJD",
+          "download_url": "https://drive.google.com/uc?id=1ZWVERMNziMvz9VqhtEGwEcuCXe0vngJD&export=download",
+          "preview_url": "https://drive.google.com/file/d/1ZWVERMNziMvz9VqhtEGwEcuCXe0vngJD/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__before-anesthesia-instructions/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/before-anesthesia-instructions",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 155445,
+      "sha256": "89f85763c845510353bd642c50c5a699df4fb54400086632dce61e1a66e5857d",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__before-anesthesia-instructions",
+      "title": "Altitude Anesthesia - Before Anesthesia Instructions",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-patients__consentimiento-informado-de-anestesia/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/consentimiento-informado-de-anestesia",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 173,
+      "sha256": "78c304af9a0c8931a6815309ee2f5964b957d95edd6c53fabaf199e45a689c75",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__consentimiento-informado-de-anestesia",
+      "title": "Altitude Anesthesia - Consentimiento Informado De Anestesia",
+      "language": "es",
+      "word_count": 11,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1_x4n7jxqfVmC9G70OILaNVV_2mubdLfT",
+          "local": "assets/pdfs/Spanish consent Form.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1_x4n7jxqfVmC9G70OILaNVV_2mubdLfT",
+          "label": "Spanish consent Form.pdf",
+          "open_url": "https://drive.google.com/open?id=1_x4n7jxqfVmC9G70OILaNVV_2mubdLfT",
+          "download_url": "https://drive.google.com/uc?id=1_x4n7jxqfVmC9G70OILaNVV_2mubdLfT&export=download",
+          "preview_url": "https://drive.google.com/file/d/1_x4n7jxqfVmC9G70OILaNVV_2mubdLfT/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__consentimiento-informado-de-anestesia/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/consentimiento-informado-de-anestesia",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 154981,
+      "sha256": "d9083a2fa2df63c54320a885ca8ae50f8f0d94695429cf0b32cba9daf3c23b35",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__consentimiento-informado-de-anestesia",
+      "title": "Altitude Anesthesia - Consentimiento Informado De Anestesia",
+      "language": "es"
+    },
+    {
+      "path": "pages/for-patients__faq/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/faq",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 139,
+      "sha256": "aeff903a5cfc080ea8e63bfcd4eee74091217b1efd380bf363d71b2e940543aa",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__faq",
+      "title": "Altitude Anesthesia - FAQ",
+      "language": "en",
+      "word_count": 7,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1LrB72YJqc2c0Vy9T07Vb4NogDHQ_Z0Zv",
+          "local": "assets/pdfs/FAQ.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1LrB72YJqc2c0Vy9T07Vb4NogDHQ_Z0Zv",
+          "label": "FAQ.pdf",
+          "open_url": "https://drive.google.com/open?id=1LrB72YJqc2c0Vy9T07Vb4NogDHQ_Z0Zv",
+          "download_url": "https://drive.google.com/uc?id=1LrB72YJqc2c0Vy9T07Vb4NogDHQ_Z0Zv&export=download",
+          "preview_url": "https://drive.google.com/file/d/1LrB72YJqc2c0Vy9T07Vb4NogDHQ_Z0Zv/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__faq/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/faq",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 154770,
+      "sha256": "eab2f78fe99c823e4a4f141d77e86aef87a69407098a8e272990be0ed1f56b4c",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__faq",
+      "title": "Altitude Anesthesia - FAQ",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-patients__informed-consent/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/informed-consent",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 157,
+      "sha256": "48872640e4daa4aef2cf6a0b97fba76ec854b881d2bde39eadee60572324acc2",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__informed-consent",
+      "title": "Altitude Anesthesia - Informed Consent",
+      "language": "en",
+      "word_count": 9,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1IpNsXcQ2BGiYyDbw-UKQkHYsgm-QQFtK",
+          "local": "assets/pdfs/Consent Form.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1IpNsXcQ2BGiYyDbw-UKQkHYsgm-QQFtK",
+          "label": "Consent Form.pdf",
+          "open_url": "https://drive.google.com/open?id=1IpNsXcQ2BGiYyDbw-UKQkHYsgm-QQFtK",
+          "download_url": "https://drive.google.com/uc?id=1IpNsXcQ2BGiYyDbw-UKQkHYsgm-QQFtK&export=download",
+          "preview_url": "https://drive.google.com/file/d/1IpNsXcQ2BGiYyDbw-UKQkHYsgm-QQFtK/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__informed-consent/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/informed-consent",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 154847,
+      "sha256": "70686401be1de5537e7feac2c0921f0fe709ae4e58318b7d37bb5b3cd4d63131",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__informed-consent",
+      "title": "Altitude Anesthesia - Informed Consent",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-patients__instrucciones-post-anestesia/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/instrucciones-post-anestesia",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 199,
+      "sha256": "f7b15215dcd6c24a2a3c1dc75e7e7aa37d30e620b0feb989683c26341803c528",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__instrucciones-post-anestesia",
+      "title": "Altitude Anesthesia - Instrucciones Post Anestesia",
+      "language": "es",
+      "word_count": 13,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "16FY6dn2RVdFxTjVLBs5bGpl8VP03F-4s",
+          "local": "assets/pdfs/Instrucciones Post Anestesia 2026.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "16FY6dn2RVdFxTjVLBs5bGpl8VP03F-4s",
+          "label": "Instrucciones Post Anestesia 2026.pdf",
+          "open_url": "https://drive.google.com/open?id=16FY6dn2RVdFxTjVLBs5bGpl8VP03F-4s",
+          "download_url": "https://drive.google.com/uc?id=16FY6dn2RVdFxTjVLBs5bGpl8VP03F-4s&export=download",
+          "preview_url": "https://drive.google.com/file/d/16FY6dn2RVdFxTjVLBs5bGpl8VP03F-4s/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__instrucciones-post-anestesia/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/instrucciones-post-anestesia",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 155006,
+      "sha256": "295f5a7f9099edfb1377f3f6bceaf5cd4171d869a50e5c2f516ee0229148bc5b",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__instrucciones-post-anestesia",
+      "title": "Altitude Anesthesia - Instrucciones Post Anestesia",
+      "language": "es"
+    },
+    {
+      "path": "pages/for-patients__instrucciones-pre-anestesia/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/instrucciones-pre-anestesia",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 187,
+      "sha256": "0101130bb16f8d3527f4e8177c605d4d0b7633a0c77ab5c8384dacbddac5a40e",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__instrucciones-pre-anestesia",
+      "title": "Altitude Anesthesia - Instrucciones Pre Anestesia",
+      "language": "es",
+      "word_count": 11,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1beo4_OSkGt4ApYRHU0a2UgifV-Dl-DhY",
+          "local": "assets/pdfs/Spanish Pre-Op Instructions.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1beo4_OSkGt4ApYRHU0a2UgifV-Dl-DhY",
+          "label": "Spanish Pre-Op Instructions.pdf",
+          "open_url": "https://drive.google.com/open?id=1beo4_OSkGt4ApYRHU0a2UgifV-Dl-DhY",
+          "download_url": "https://drive.google.com/uc?id=1beo4_OSkGt4ApYRHU0a2UgifV-Dl-DhY&export=download",
+          "preview_url": "https://drive.google.com/file/d/1beo4_OSkGt4ApYRHU0a2UgifV-Dl-DhY/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__instrucciones-pre-anestesia/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/instrucciones-pre-anestesia",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 155021,
+      "sha256": "c6eb67da34f98dec325e4cc24e29ccca4b22ab0b8795947bb70e5c1b86d9ee20",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__instrucciones-pre-anestesia",
+      "title": "Altitude Anesthesia - Instrucciones Pre Anestesia",
+      "language": "es"
+    },
+    {
+      "path": "pages/for-patients__patient-privacy-policy/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/patient-privacy-policy",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 185,
+      "sha256": "ddf7c846c9424c823200b37dd954f3d0a1dbc98d9e7dfa1b341c303116dce681",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__patient-privacy-policy",
+      "title": "Altitude Anesthesia - Patient Privacy Policy",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1MFGxXsDz3BX8V-qACNQJwrFyAG43IJYr",
+          "local": "assets/pdfs/AAG Patient Privacy Policy.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1MFGxXsDz3BX8V-qACNQJwrFyAG43IJYr",
+          "label": "AAG Patient Privacy Policy.pdf",
+          "open_url": "https://drive.google.com/open?id=1MFGxXsDz3BX8V-qACNQJwrFyAG43IJYr",
+          "download_url": "https://drive.google.com/uc?id=1MFGxXsDz3BX8V-qACNQJwrFyAG43IJYr&export=download",
+          "preview_url": "https://drive.google.com/file/d/1MFGxXsDz3BX8V-qACNQJwrFyAG43IJYr/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__patient-privacy-policy/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/patient-privacy-policy",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 154852,
+      "sha256": "9aff145e05c0c84bc3e104931b93b5f1e5ded6851182ed0e869546078f0a987a",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__patient-privacy-policy",
+      "title": "Altitude Anesthesia - Patient Privacy Policy",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-patients__payments/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/payments",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 330,
+      "sha256": "2473971a71e4dbbbcc82aef673005538c9914c223e2781afc84d7cf31939db4f",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__payments",
+      "title": "Altitude Anesthesia - Payments",
+      "language": "en",
+      "word_count": 45,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQe53kRqnYj0cjGM77vAd1nHX-e9QVfZ8kdLtSMR48LAziVjjquij5EzM2oGNjER_o1RDBKTtE_E28AgXP90kqOYiuoFOSI42h16-x23hQRKXclx1nJzmvrcoaAyHgl1iQGChig4eRjlSLwLjksPSobYI-_6wL4YVBYlEIb-oSmM25DIB87YXgQ8If2rO3qaGIvelFymGuJIL7wfaXVEfr_HUayb6sAmJ3xx7GyH=w1280",
+          "local": "assets/images/contact-us--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__payments/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/payments",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 160927,
+      "sha256": "b398fe13ed5e31215538dccfc1c8664cc9460425df48671850c3819b2724bef6",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__payments",
+      "title": "Altitude Anesthesia - Payments",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-patients__preguntas-frecuentes/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/preguntas-frecuentes",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 155,
+      "sha256": "293d59da81fde3f6679431bb85eee50e857b664cc35cc447def56fb7b1cf38f4",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients__preguntas-frecuentes",
+      "title": "Altitude Anesthesia - Preguntas Frecuentes",
+      "language": "es",
+      "word_count": 9,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1zoUSxTh9cz3a4lCWhy86hhUhBFSHwEWV",
+          "local": "assets/pdfs/Spanish FAQ.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1zoUSxTh9cz3a4lCWhy86hhUhBFSHwEWV",
+          "label": "Spanish FAQ.pdf",
+          "open_url": "https://drive.google.com/open?id=1zoUSxTh9cz3a4lCWhy86hhUhBFSHwEWV",
+          "download_url": "https://drive.google.com/uc?id=1zoUSxTh9cz3a4lCWhy86hhUhBFSHwEWV&export=download",
+          "preview_url": "https://drive.google.com/file/d/1zoUSxTh9cz3a4lCWhy86hhUhBFSHwEWV/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients__preguntas-frecuentes/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients/preguntas-frecuentes",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 154909,
+      "sha256": "0e82dc9d73fc1ca20e3fd57fddf6fa32ed1293072638a5f5bcb7a96ef071040a",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients__preguntas-frecuentes",
+      "title": "Altitude Anesthesia - Preguntas Frecuentes",
+      "language": "es"
+    },
+    {
+      "path": "pages/for-patients/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1700,
+      "sha256": "db40bab1e99b57b65c5e32f32444ddd321c4d1ade0e0453bbd373bd8fe07bc06",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-patients",
+      "title": "Altitude Anesthesia - For Patients",
+      "language": "en",
+      "word_count": 107,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeGGx3gyMczldkDRVlzLh-5eZK_Aw2KCTtT0VQiT5yegKte67Yk04eKVrQFAjnyje35CaF7sxRnZp4yL89J65TQwxFJN2DIKstjdWS7aA0RbHY5y3o2axBYlh5qeXg0Vz60f9kT0jDCnZYf6vetCTsU1HldYbMKbLwjzJaEqwoqF3HB37O_uDuNKYtu16664bdobTlSQT4lVzK24z8GKVTaDGgL6_NXLW8kTw=w1280",
+          "local": "assets/images/contact-us--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [
+        {
+          "kind": "iframe",
+          "url": "https://www.youtube.com/embed/XVUUE8ofXSo?enablejsapi=1&errorlinks=1&origin=https%3A%2F%2Fsites.google.com&vl=1",
+          "label": "YouTube Video, Altitude Anesthesia Group   Informational Video 4K FINAL"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-patients/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-patients",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 179061,
+      "sha256": "3991130b973931b2c0ab3fa9902303c641ab5e0f8a29b370355dd100ab6177c9",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-patients",
+      "title": "Altitude Anesthesia - For Patients",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-professionals__2026-anesthesia-request-form-for-cases-occurring-in-2026/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/2026-anesthesia-request-form-for-cases-occurring-in-2026",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 189,
+      "sha256": "93e76fe1617e446916449dbf5bf3bd202b46917e747f3e184682dc216743c02e",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-professionals__2026-anesthesia-request-form-for-cases-occurring-in-2026",
+      "title": "Altitude Anesthesia - 2026 Anesthesia Request Form (for cases occurring in 2026)",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1TXbHbqlIHmVhgIDsWgglxvM8cx0GKM8U",
+          "local": "assets/pdfs/Anesthesia Request Form 2026.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1TXbHbqlIHmVhgIDsWgglxvM8cx0GKM8U",
+          "label": "Anesthesia Request Form 2026.pdf",
+          "open_url": "https://drive.google.com/open?id=1TXbHbqlIHmVhgIDsWgglxvM8cx0GKM8U",
+          "download_url": "https://drive.google.com/uc?id=1TXbHbqlIHmVhgIDsWgglxvM8cx0GKM8U&export=download",
+          "preview_url": "https://drive.google.com/file/d/1TXbHbqlIHmVhgIDsWgglxvM8cx0GKM8U/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-professionals__2026-anesthesia-request-form-for-cases-occurring-in-2026/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/2026-anesthesia-request-form-for-cases-occurring-in-2026",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 155312,
+      "sha256": "16de2e3bb9d69af3688aeeecce4fe8115a2516e96ee26973a46a791fb94f82ea",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-professionals__2026-anesthesia-request-form-for-cases-occurring-in-2026",
+      "title": "Altitude Anesthesia - 2026 Anesthesia Request Form (for cases occurring in 2026)",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-professionals__2027-anesthesia-request-form/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/2027-anesthesia-request-form",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 189,
+      "sha256": "54580cfb8453b0fcfcfb37b3be7d268ef0af087fbabb4c3c0d7f43a26a2d41dc",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-professionals__2027-anesthesia-request-form",
+      "title": "Altitude Anesthesia - 2027 Anesthesia Request Form",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1igKbULHugsygLQQerdRlaJxFqRvcVy5K",
+          "local": "assets/pdfs/2027 Anesthesia Request Form.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1igKbULHugsygLQQerdRlaJxFqRvcVy5K",
+          "label": "2027 Anesthesia Request Form.pdf",
+          "open_url": "https://drive.google.com/open?id=1igKbULHugsygLQQerdRlaJxFqRvcVy5K",
+          "download_url": "https://drive.google.com/uc?id=1igKbULHugsygLQQerdRlaJxFqRvcVy5K&export=download",
+          "preview_url": "https://drive.google.com/file/d/1igKbULHugsygLQQerdRlaJxFqRvcVy5K/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-professionals__2027-anesthesia-request-form/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/2027-anesthesia-request-form",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 154988,
+      "sha256": "2f444052add63d1524f18c892cfacde5917c742baaa2ca70b1efdf82c53af61f",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-professionals__2027-anesthesia-request-form",
+      "title": "Altitude Anesthesia - 2027 Anesthesia Request Form",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-professionals__adult-patient-selection/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/adult-patient-selection",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 197,
+      "sha256": "9bd89b3803393c3eff32dd33dbe59302bdd1c296edab72e7f06163ea2d05de8c",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-professionals__adult-patient-selection",
+      "title": "Altitude Anesthesia - Adult Patient Selection",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1E6iiS3GAEGUvuz6sHRCGKevhzYAzIoFS",
+          "local": "assets/pdfs/ADULT Patient Selection Criteria.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1E6iiS3GAEGUvuz6sHRCGKevhzYAzIoFS",
+          "label": "ADULT Patient Selection Criteria.pdf",
+          "open_url": "https://drive.google.com/open?id=1E6iiS3GAEGUvuz6sHRCGKevhzYAzIoFS",
+          "download_url": "https://drive.google.com/uc?id=1E6iiS3GAEGUvuz6sHRCGKevhzYAzIoFS&export=download",
+          "preview_url": "https://drive.google.com/file/d/1E6iiS3GAEGUvuz6sHRCGKevhzYAzIoFS/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-professionals__adult-patient-selection/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/adult-patient-selection",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 155031,
+      "sha256": "c02ad2446246f2b5d52e985defcaf02dbbc3e06c3191b19f9392259c8eaf3883",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-professionals__adult-patient-selection",
+      "title": "Altitude Anesthesia - Adult Patient Selection",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-professionals__pediatric-patient-selection/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/pediatric-patient-selection",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 205,
+      "sha256": "4de8421d492542a5d8e32ae42468300f5e8667341ad42fb58e95a2f64bcf2040",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-professionals__pediatric-patient-selection",
+      "title": "Altitude Anesthesia - Pediatric Patient Selection",
+      "language": "en",
+      "word_count": 13,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1Wcp6IKIuNDgPAknHAFXATAjqHv7k3XVc",
+          "local": "assets/pdfs/PEDIATRIC Patient Selection Criteria.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1Wcp6IKIuNDgPAknHAFXATAjqHv7k3XVc",
+          "label": "PEDIATRIC Patient Selection Criteria.pdf",
+          "open_url": "https://drive.google.com/open?id=1Wcp6IKIuNDgPAknHAFXATAjqHv7k3XVc",
+          "download_url": "https://drive.google.com/uc?id=1Wcp6IKIuNDgPAknHAFXATAjqHv7k3XVc&export=download",
+          "preview_url": "https://drive.google.com/file/d/1Wcp6IKIuNDgPAknHAFXATAjqHv7k3XVc/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-professionals__pediatric-patient-selection/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/pediatric-patient-selection",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 155040,
+      "sha256": "54da1a36a7c70e96ef7fd6c5f1913096d17b5b04b2a736fde1f37e7f6313ea69",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-professionals__pediatric-patient-selection",
+      "title": "Altitude Anesthesia - Pediatric Patient Selection",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-professionals__sick-child-flowchart/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/sick-child-flowchart",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 173,
+      "sha256": "3cbd0cb522aa76c0e23b7f93797733c7a49ecf2a87857cfb58db1712e4cb8fff",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-professionals__sick-child-flowchart",
+      "title": "Altitude Anesthesia - Sick Child Flowchart",
+      "language": "en",
+      "word_count": 11,
+      "content_source": "pdf-embed-only",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "1DETkMym40lE8K3Y6FBvivBjJ76_4RNWT",
+          "local": "assets/pdfs/Sick Child Flowchart.pdf",
+          "status": "ok"
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "drive-file",
+          "id": "1DETkMym40lE8K3Y6FBvivBjJ76_4RNWT",
+          "label": "Sick Child Flowchart.pdf",
+          "open_url": "https://drive.google.com/open?id=1DETkMym40lE8K3Y6FBvivBjJ76_4RNWT",
+          "download_url": "https://drive.google.com/uc?id=1DETkMym40lE8K3Y6FBvivBjJ76_4RNWT&export=download",
+          "preview_url": "https://drive.google.com/file/d/1DETkMym40lE8K3Y6FBvivBjJ76_4RNWT/preview"
+        }
+      ],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/for-professionals__sick-child-flowchart/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/sick-child-flowchart",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 154873,
+      "sha256": "cf3f0ec060cdb7253d6b3533529ed008ac2354cb7e54a9f6e9e39410328227d5",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-professionals__sick-child-flowchart",
+      "title": "Altitude Anesthesia - Sick Child Flowchart",
+      "language": "en"
+    },
+    {
+      "path": "pages/for-professionals/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3437,
+      "sha256": "8ca0437a8dc923f09247fedc221b866d0ae4684643cd200ce880b7da7b1b7579",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "for-professionals",
+      "title": "Altitude Anesthesia - For Professionals",
+      "language": "en",
+      "word_count": 401,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [
+        {
+          "drive_id": "0BzKoVwvexVATejBPM0U3TFl6czA",
+          "local": null,
+          "status": "missing"
+        }
+      ],
+      "embeds": [],
+      "outbound_links": [
+        {
+          "href": "https://www.google.com/url?q=https%3A%2F%2Fsites.google.com%2Faltitudeanesthesia.com%2Fhome%2Ffor-professionals%2F2026-anesthesia-request-form-for-cases-occurring-in-2026&sa=D&sntz=1&usg=AOvVaw0qzyJXMJGOml9K8k8KvyMX",
+          "text": "2026 Anesthesia Request Form",
+          "kind": "other",
+          "resolved_href": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals/2026-anesthesia-request-form-for-cases-occurring-in-2026"
+        },
+        {
+          "href": "https://drive.google.com/file/d/0BzKoVwvexVATejBPM0U3TFl6czA/view",
+          "text": "https://drive.google.com/file/d/0BzKoVwvexVATejBPM0U3TFl6czA/view",
+          "kind": "google-drive"
+        }
+      ]
+    },
+    {
+      "path": "pages/for-professionals/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/for-professionals",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 175371,
+      "sha256": "005eff3c7a1c1a30e9e173f25f64016191ccadf64ede4a82826063d97a11f792",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "for-professionals",
+      "title": "Altitude Anesthesia - For Professionals",
+      "language": "en"
+    },
+    {
+      "path": "pages/home__home/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/home",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1455,
+      "sha256": "94e7595ee9e26e58f9024520c40369c86fb3ae7b901ff8315d174ea29ba5d3b2",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "home__home",
+      "title": "Altitude Anesthesia",
+      "language": "en",
+      "word_count": 163,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdqwQm_qnWu37aLEBj2f-39Qoy13toqf0U7iL98U0dHf6JiPWBfganNW05I34kZVpQWu9pXM4ajYEkS6KoLfo-nQeVMw6DKMQMVB9tLWMM11idscH1YZHoZ31lJnXhqlZM3qFth0VN0Vdyw9GcXLGdTUETKheW_tHri3fckRNI7rO5Kes3cd-NRVIKR_3Aw9sc_nPcRRkEUN3QBlpkkfQGCIJhzuavM_ksWmN_xJ7M=w1280",
+          "local": "assets/images/home--2.png",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeI4EFlFzISI5OMSccpjCt_5lYsticf9e6dP9s7ieZbSJoJwKF4DaqHS2ztJozUJOQ0Xuta2w4Asn0NZVP4KlvWtVRwKPckLCGMKiesL80HoEXbPrzgyTZib4zj2jo4uy7xTBUWhtPPl0i25_Mu6lctfvmxaWswy-3gxBLK_WMY7eeo1P6umxgPXdrmguFqhciP-lqh_RGK1uvrYHjlsuqVnm1s2zkaqiZl1rMlWto=w1280",
+          "local": "assets/images/home--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/home__home/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/home",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 170767,
+      "sha256": "38ee208432f83fbc23c5ebf4d2ce7930f9c5157df6c4438560884a4553411449",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "home__home",
+      "title": "Altitude Anesthesia",
+      "language": "en"
+    },
+    {
+      "path": "pages/home/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1455,
+      "sha256": "94e7595ee9e26e58f9024520c40369c86fb3ae7b901ff8315d174ea29ba5d3b2",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "home",
+      "title": "Altitude Anesthesia",
+      "language": "en",
+      "word_count": 163,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdqwQm_qnWu37aLEBj2f-39Qoy13toqf0U7iL98U0dHf6JiPWBfganNW05I34kZVpQWu9pXM4ajYEkS6KoLfo-nQeVMw6DKMQMVB9tLWMM11idscH1YZHoZ31lJnXhqlZM3qFth0VN0Vdyw9GcXLGdTUETKheW_tHri3fckRNI7rO5Kes3cd-NRVIKR_3Aw9sc_nPcRRkEUN3QBlpkkfQGCIJhzuavM_ksWmN_xJ7M=w1280",
+          "local": "assets/images/home--2.png",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeI4EFlFzISI5OMSccpjCt_5lYsticf9e6dP9s7ieZbSJoJwKF4DaqHS2ztJozUJOQ0Xuta2w4Asn0NZVP4KlvWtVRwKPckLCGMKiesL80HoEXbPrzgyTZib4zj2jo4uy7xTBUWhtPPl0i25_Mu6lctfvmxaWswy-3gxBLK_WMY7eeo1P6umxgPXdrmguFqhciP-lqh_RGK1uvrYHjlsuqVnm1s2zkaqiZl1rMlWto=w1280",
+          "local": "assets/images/home--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/home/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 170773,
+      "sha256": "41ba6cd0b1e83a9246ebf3a0f58635eba4f8c6c904b261bf8e0d31319df5a044",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "home",
+      "title": "Altitude Anesthesia",
+      "language": "en"
+    },
+    {
+      "path": "pages/meet-the-team__claudia-merjil/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/claudia-merjil",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 427,
+      "sha256": "d13b1659e7c8c68a6d7f2acfb6284f71a42a624743c028df2d00c617c7fff3eb",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "meet-the-team__claudia-merjil",
+      "title": "Altitude Anesthesia - Claudia Merjil",
+      "language": "en",
+      "word_count": 52,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeAu05BMSvQf5jOQ4sD8DGwsOYvPzmgS-5yaLa9Z6Gfoqgc6AxH82RIEOUTAFh0tOV0gC4MzeavwI7CKkkGsYzcUYvSmpUH2PTJuRyY38yh8KlOpKrqhx7ziR0-tTKfqe25ltNY62I6jFb8Qz_oBWZYdeFb-0aPA0vGUHGmyH6cMQjVlmyK2t9IFmj_S16nqgwxyonDY58iugVdAnYoRX2VPWELY06YdOh5lFph=w1280",
+          "local": "assets/images/meet-the-team__claudia-merjil--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": [
+        {
+          "href": "mailto:cmerjil@altitudeanesthesia.com",
+          "text": "cmerjil@altitudeanesthesia.com",
+          "kind": "mailto"
+        }
+      ]
+    },
+    {
+      "path": "pages/meet-the-team__claudia-merjil/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/claudia-merjil",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 159476,
+      "sha256": "3d30c7d130fe904140f7fd57e152527c5be6a020b3e6c6a5b49a89d4cb0286be",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "meet-the-team__claudia-merjil",
+      "title": "Altitude Anesthesia - Claudia Merjil",
+      "language": "en"
+    },
+    {
+      "path": "pages/meet-the-team__dr-james-villalon/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-james-villalon",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1180,
+      "sha256": "a4f747aaf0ac7e725d9f51ad24f9e83f08071714bfe988998711a79835f4c4d7",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "meet-the-team__dr-james-villalon",
+      "title": "Altitude Anesthesia - Dr. James Villalon",
+      "language": "en",
+      "word_count": 161,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdC1Rb1AaZgn3qI5urGzSWuAaDpHo854btUyaGZLaxKmDAG_yJBgR30h-1S9dyzeOxZEtBf6tWZEiOP0AGplkVDgi_SySv7_dtJSYUUIg0HGZqVHSSgP9srNVkoHLaHtatDujvRos8GDZbDfw0jHx5dNmUTzlCFSpukvdvBsEGf_muBHXUVH0hNqAenRVm7duqiVUQpgEkZxv39gGCauY2F_A2QVPpGe4bH2QUf=w1280",
+          "local": "assets/images/meet-the-team__dr-james-villalon--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/meet-the-team__dr-james-villalon/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-james-villalon",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 160095,
+      "sha256": "52479da0d8f63b1c350f05af2547910c1bfd144ddd0401ddbebbb74f350bfbab",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "meet-the-team__dr-james-villalon",
+      "title": "Altitude Anesthesia - Dr. James Villalon",
+      "language": "en"
+    },
+    {
+      "path": "pages/meet-the-team__dr-ryen-birkinbine/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-ryen-birkinbine",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2008,
+      "sha256": "fd8dc898e249129fe261a1ffd244958f743a0a31554aafe03289629a05221b8f",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "meet-the-team__dr-ryen-birkinbine",
+      "title": "Altitude Anesthesia - Dr. Ryen Birkinbine",
+      "language": "en",
+      "word_count": 289,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQc8bHdGeePfEjDyL0A2v0dp1i2K11T6YximrRI2IXl_xBPl7zuFjSLGpk3xdANqljZebmGKiLNe427XLFm4KC4T9GwgpG18GJ6jl_y9C_kEioGhzNBUjY4J2JFhOP0d1wLvmdr99r4OUQvaqQAjvzXkDsniTTRqcCAnT5vOum-rnxz6HQ5x6uJDBg_AsDZhsC1WwxDrcjzQS6JH4r_zVtuOS83rPX49sBA-gB_Y=w1280",
+          "local": "assets/images/meet-the-team__dr-ryen-birkinbine--1.jpg",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/meet-the-team__dr-ryen-birkinbine/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-ryen-birkinbine",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 160499,
+      "sha256": "8d6801762128a2b39687496502684ee45cc1c62e713ea2b05fd97dcd9f58b7d1",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "meet-the-team__dr-ryen-birkinbine",
+      "title": "Altitude Anesthesia - Dr. Ryen Birkinbine",
+      "language": "en"
+    },
+    {
+      "path": "pages/meet-the-team__dr-shaheen-moezzi/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-shaheen-moezzi",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1242,
+      "sha256": "5e2dc98dec2d2285a85f613bd11f85b6f38d6e9c6f52ff4ff1abf0d7814da528",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "meet-the-team__dr-shaheen-moezzi",
+      "title": "Altitude Anesthesia - Dr. Shaheen Moezzi",
+      "language": "en",
+      "word_count": 177,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQfsif1AgxcxOdYuClthNCfbYtIIwWYJYzSkvlq9W2ke2Kr4H89SqYvefw8DpFwiEgdBdX7YKtLgcdoUKKSiBIX3KImP89p3Jm2kY2_qHcxuN6hDtRgyyCIVYn6pY6FWW5ePD7POPTQwxCJ6NMhY5PKA04HUYCj1_oaV54jxHyQKL_8M3Y29AHDMHR8jJXnFqcCNAho5ZX7rznS_2uXwpP4G2f9_7UModz9hZldu=w1280",
+          "local": "assets/images/meet-the-team__dr-shaheen-moezzi--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/meet-the-team__dr-shaheen-moezzi/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-shaheen-moezzi",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 159392,
+      "sha256": "91f77f938b7251e93812725ed4ca2a46a7f6b4667da8745f6af00b9540ef0d94",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "meet-the-team__dr-shaheen-moezzi",
+      "title": "Altitude Anesthesia - Dr. Shaheen Moezzi",
+      "language": "en"
+    },
+    {
+      "path": "pages/meet-the-team__dr-sujin-yi/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-sujin-yi",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1597,
+      "sha256": "bffd56c9d4c8251abba317f63a7967aae6441235bbfc41777391b54ae23ee60a",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "meet-the-team__dr-sujin-yi",
+      "title": "Altitude Anesthesia - Dr. Sujin Yi",
+      "language": "en",
+      "word_count": 222,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQde22pX2HwK9UmnTJhQ0v1kMeaKktMkycan1FJojvwSDIEfaHd39E9M_p0k5jFn7d8RYSI3-eE0ikoHD_oBnVn36SKXg6a8pSV7OfZPEVgLLi3nwVyS3r5j1-f-xgkuFs7TQm8NIHxdg77QJbNfLasWSrNYGydBwAWkFE2DNJ9KP7im4oxFjrB76I3C-bU=w1280",
+          "local": "assets/images/meet-the-team__dr-sujin-yi--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/meet-the-team__dr-sujin-yi/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-sujin-yi",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 159311,
+      "sha256": "ce001bb0cc44c4bb0af13bbe1f969a650b69d4e581fb49ae7e64699de403e5a8",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "meet-the-team__dr-sujin-yi",
+      "title": "Altitude Anesthesia - Dr. Sujin Yi",
+      "language": "en"
+    },
+    {
+      "path": "pages/meet-the-team__dr-taylor-gordon/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-taylor-gordon",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1478,
+      "sha256": "abc85c7e21a47a617af198643625509d802773446e98779cb5e8e2d6b321aca4",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "meet-the-team__dr-taylor-gordon",
+      "title": "Altitude Anesthesia - Dr. Taylor Gordon",
+      "language": "en",
+      "word_count": 204,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeASBvwfXGhmK7aqxeMcpMWz9HwXtUvlIhQLHLv0_f_kTDisoG5aoFo42uRrYN0pzM9-5D3xczIQ8Fv6LlzjN6Zmmg0bbw5vE_-uR8so6nsTeWLyWdHv__T0hF8UiBUdJgh8ltNTasz1pqzx2Ednt44Mf5N0PG_AG9kd3QSOgcPILNkKVQzih6kIeSPjaeqEUIOdZzy-8fRvt3x8DyQfTY8ebCCQzkBGSN0ivGN=w1280",
+          "local": "assets/images/meet-the-team__dr-taylor-gordon--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": []
+    },
+    {
+      "path": "pages/meet-the-team__dr-taylor-gordon/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/dr-taylor-gordon",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 160286,
+      "sha256": "2632d90360dab79430484b26e0bf6888ddfc2569547fbe25bdd1fac8938c58d4",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "meet-the-team__dr-taylor-gordon",
+      "title": "Altitude Anesthesia - Dr. Taylor Gordon",
+      "language": "en"
+    },
+    {
+      "path": "pages/meet-the-team__serina-king/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/serina-king",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 805,
+      "sha256": "361c71325da92481625e7c51995cd40c77e6bd1a25b7e9d0aa485f7685ec3ad5",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "meet-the-team__serina-king",
+      "title": "Altitude Anesthesia - Serina King",
+      "language": "en",
+      "word_count": 91,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQfQjv2e3QqMkUHV_FabLoM5QBBdTgp0Xsoi1njBUptbMGKqKQ6uIJCHxDnCKMJvjM44g9BZhqUU5bb1c8VDLErZ5GGka2rRggXOsvOGcWnETsRoMUOL-CaAIt1piC05_uUZ3sDehk-_3sxsQJEjirNMLg3HFGeOaGT-llX_KDMXZF3mylUk_oXVxEidMn_77xUfmT19mi3r4FpGjCt4xZQfttJ6IcP548M2Vd4--0U=w1280",
+          "local": "assets/images/meet-the-team__serina-king--1.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": [
+        {
+          "href": "mailto:sking@altitudeanesthesia.com",
+          "text": "sking@altitudeanesthesia.com",
+          "kind": "mailto"
+        }
+      ]
+    },
+    {
+      "path": "pages/meet-the-team__serina-king/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team/serina-king",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 160607,
+      "sha256": "15f3373710496d38f82872d9d10da6cedf8c974c08394f30017eaa3cdc7a233a",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "meet-the-team__serina-king",
+      "title": "Altitude Anesthesia - Serina King",
+      "language": "en"
+    },
+    {
+      "path": "pages/meet-the-team/content.md",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team",
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1616,
+      "sha256": "9e67c4de9ac135947690937f4a2ac6cbb001fb757631e11d38987e0d9ad2b3b7",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-content",
+      "slug": "meet-the-team",
+      "title": "Altitude Anesthesia - Meet the Team",
+      "language": "en",
+      "word_count": 93,
+      "content_source": "html-text",
+      "images": [
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcR6KzgWk4BXmKm-669VOz8g1cyEsqA-3UNRp-U5dAvlPXbwi3pCFIatWm1wvB_pkftN6_k7NUtemSSbpimPIEBaDzNNGeYlqTGFnPHP6Dizl9fPvXkaNvvUGgh5cDCEKrU8WBZdqtaNLEVkHkmUjZWDi_MhXlEDzkdWz4m2NxyVK0l_lOwFX2QgmFfwZK2RtcqSMtFCtMC701-ssYvpjHo0NHdeyZRNrYGk73W=w1280",
+          "local": "assets/images/meet-the-team--5.jpg",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcVkx5J6udRmUNHcaU_O9rYksZiQ8-l9Ce0kOu6k2G0X9QayU7u7-j4qmKeSt7PUFIld4VvFifksEb_mtaCM9FW56FJDsqshR_Obfr4Qy9qgOKO9GNxplhNqBsOyrtKMei4opYQpySKApg8f7Ap_XNjXwIqts29pRO88tTDg0RDyTOVtGDsyG51M8mzQVaepXV0J-ybhfAOH7Kg_biHb5tFoQlrMEJqgtHi6Kb-ZV0=w1280",
+          "local": "assets/images/meet-the-team--6.jpg",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcbay-vjTO7bBxOStsIIZy3TpofHK0bWD-iTTjqPWh8GSp6nkOFcU2CtHXv0fmsli3Jet9yhdieyjZ2zOvM_eaHnScmsFNlcwu76lqSbRo7bi6mynYg1iXHuFvhgphOy5MgafVYfx_UPvwEUJfzKq8DgC33J-D3AEc1SG3c3SSLhn51_cEKKVzmF0Tvcte0BCdfrTFMOY7GmnsBGdtIywzGSeMTHDDAXHdPDNk3ITY=w1280",
+          "local": "assets/images/meet-the-team--1.jpg",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQckMoE6l7IZEvUZ1ypVNaz7NGUuJ5mkOfUtukgBWJmhDheMzAP7cSPUvnU68IChggXZkScMyXzamnYoKn-whZThJ6Igft-QbwUHyLSntrFzsZR3Fyahw8PQcHTcMBPBvuJkTHgd_xZAMLGkoQtf-MPw62qQ-MDcgP1wFl2OLzZhiNNFPo41v3Oujf52f7o=w16383",
+          "local": "assets/images/site-chrome--1.png",
+          "in_content": false
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdHIp3uZXzIpAwt1_O6O8mns5lPIi9NU9JYrIwGsLg7DXi45eUEgJVnpvh6LzkOvkZJwvi8NaNXs7pcg9nscz9ZzFMZZb_HA7vaaX_c52EsMynobpZnGQzndlOlIhEYoMa8tHu3rUYJMyB20AGDIKytTJXx6eWBWum3AuKrSZIjk01SGS4--orZrY-RF_iYZgke2wmzTyuLBCNZOPV1TW0sWaHVWZY4AUwrHRpa=w1280",
+          "local": "assets/images/meet-the-team--8.jpg",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdHjmEg8YxNZ3gLboKAS5Dvq-IIgWNxzM_hhxwFt1zSdnftFInfJpUCZ1e0oLcqYvPK85F29Rlwa3ianjY0PBHEQ8r1h8LpCCg36pCn0Z-5YC7x4uVbI5Uz2jO9BcNEcNkJc-r5SgYvwV8pAqhTbUGtY6f7otYgAaJVEvxQ1UXOX6EjQ-QTWcql6Zrabk9pqbZVwcegc0EYdfkXA5YAWRKWDTSG72e2a3a3kCkU=w1280",
+          "local": "assets/images/meet-the-team--2.jpg",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQe22bsIia_0cIWlRNIym98NICdYnUistwvjEujQjuRWYvYW8eeSeyxtH4Hx2Brw0c-YVKgBvj4__4DDMTOa0vq19geBn3MGu8g2EDYKZolY_SFlqRHAU2p3KC_yNhyT8rvpXZRHqodz8iTpStcCvWx-UJ3vXhntxX1YkzKXGAj-ciEGwVGCqdrL3P5yFHlSowD3Oe8T6zn32-BspDWU5JzRU-D_STkO71Rnk_ZFOow=w1280",
+          "local": "assets/images/meet-the-team--7.jpg",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeCa_CzHKiR-OjjSa4Eh0rz7hpNWsfj-6yOBSx3WIQHgJ7ciTk_mUK5wc6mkeAnCAvvcX52lkd2fNCe8uCnYdaRAxXhD0_8LETrar-Mrtv6cxWZwyFFxjD98ZdAHcZT-mbpDdfgM96NY0WaIQa7v5vdLS0dllnguPAqTxXviPZVi9IBbzHDTCrwbdvTjcs138Tt59GymgSo9EcXOoQxidXNRk1mYTTlle1FQUf8B7g=w1280",
+          "local": "assets/images/meet-the-team--4.jpg",
+          "in_content": true
+        },
+        {
+          "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeMLBZh5vzxxg-Z7Ii6Rgy_pGQLH3SQs3cRS4e9Bdgt4L4MJHK6eST9hnH_4Xd1PeUxFspoV1b7JKwpBz-ldl7DeVktEqAkS-U3UbP5jXaG4inI5LK0CtAoWCdNo9Mdg7kjwTUBp0Rgqgnx1n08E2dheA8ss84HCx8btAdSJP7dS5qj_gOenuw38EkiLSsMspJ7PfvniczhPEc1R6nCiDU72f2Ue033yQ63P95RrM4=w1280",
+          "local": "assets/images/meet-the-team--3.jpg",
+          "in_content": true
+        }
+      ],
+      "pdfs": [],
+      "embeds": [],
+      "outbound_links": [
+        {
+          "href": "https://sites.google.com/d/15ubV9GIXjEQ64wIEqCfmU78LKgVwUnam/p/1KHqZfvSV5o4W1wKyqIHwALoqjFovmESq/edit",
+          "text": "Dr. Sujin Yi",
+          "kind": "other"
+        }
+      ]
+    },
+    {
+      "path": "pages/meet-the-team/raw.html",
+      "source_url": "https://sites.google.com/altitudeanesthesia.com/home/meet-the-team",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 175219,
+      "sha256": "c839d80ea1fe0acfd956944bfc57e0d440cca17107b13127cfae51f0c3f6ee52",
+      "fetched_at": "2026-11-30T21:24:28.977Z",
+      "status": "ok",
+      "kind": "page-raw",
+      "slug": "meet-the-team",
+      "title": "Altitude Anesthesia - Meet the Team",
+      "language": "en"
+    }
+  ]
+}
