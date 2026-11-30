@@ -1,0 +1,156 @@
+# Altitude Anesthesia Group website (prototype)
+
+Demo prototype of a replacement website for Altitude Anesthesia Group, a dental anesthesiology practice in Denver, CO.
+Built by Fox Dog Software Development, LLC.
+The client has not approved anything yet.
+This repo exists to show the partners a working preview.
+
+Current site (source of all content): https://sites.google.com/altitudeanesthesia.com/home
+
+## Who the site is for
+
+- **Patients and parents.**
+  Many patients are children.
+  Readers are often anxious and on a phone.
+  They need: what happens next, instructions, forms, payment.
+- **Referring dentists.**
+  They need: who the group treats, how to request a case, what their office must provide.
+
+The practice travels to dental offices.
+It does not have its own clinic for patients to visit.
+
+## Stack
+
+- Astro, static output.
+  No client-side JavaScript unless a component needs it.
+- Content as Markdown in content collections, so it stays portable if the client later chooses WordPress.
+- Two languages, English and Spanish, as proper i18n routes (`/` and `/es/`).
+- Deploy the preview on GitHub Pages.
+  The preview is a project site served under a sub-path, so set Astro's `site` and `base` in one place and build every internal link from `base`.
+  The sub-path goes away at launch.
+- Every preview page carries a `noindex` robots meta tag so the preview does not compete with the live site in search.
+- Commands: fill in after scaffolding (`npm run dev`, `npm run build`).
+
+## Orchestration
+
+- Fable or Opus acts as the orchestrator for this project.
+- The orchestrator delegates page-level work to subagents and may be limited to set-up and tear-down.
+- Sonnet agents do the mirroring script and the page-by-page content conversion.
+- The orchestrator or one Opus agent builds the scaffold and the two template pages.
+
+## Hard rules
+
+1. **No patient data, ever.**
+   This site never collects, stores or transmits health information.
+2. **No working forms in the prototype.**
+   Not even a contact form.
+   Use `tel:` and `mailto:` links.
+3. **No analytics, ad pixels or third-party trackers.**
+   Healthcare site.
+   Ask before adding any external script.
+4. **Forms and payments are links to Curve.**
+   The practice runs Curve Dental.
+   Curve's Smart Forms and payment tools handle both.
+   Do not build forms, do not add Stripe, do not attempt an API integration (Curve has no public API).
+5. **Keep Curve URLs in one config file** (`src/config/links.ts`) as placeholders until the real ones are confirmed: `CURVE_PORTAL_URL`, `CURVE_FORMS_URL`, `CURVE_PAY_URL`.
+6. **Do not write medical or legal content.**
+   Carry over the existing copy.
+   Light edits for clarity only.
+   Pre/post-anesthesia instructions, informed consent and the privacy policy are the practice's text and stay word for word.
+7. **Do not machine-translate medical copy.**
+   Use the existing Spanish pages.
+   If an English page has no Spanish version, leave a visible TODO instead of translating.
+   Every page still gets an `/es/` route: a page with no Spanish source shows the English text under a "translation pending" notice.
+   Navigation and button labels may be translated, and are flagged for a native-speaker check.
+8. **Do not invent facts.**
+   No made-up bios, credentials, photos, testimonials, reviews, prices or statistics.
+   Missing information gets a TODO.
+9. **No secrets in the repo.**
+   No API keys, logins or tokens.
+
+## Site map (from the current site)
+
+- Home
+- Meet the Team (one profile per person)
+- For Professionals
+  - Anesthesia Request Form (placeholder page only, see below)
+  - Adult Patient Selection
+  - Pediatric Patient Selection
+- For Patients
+  - Payments (link to Curve)
+  - Before and After Anesthesia Instructions
+  - Informed Consent
+  - FAQ
+  - Patient Privacy Policy
+- Spanish: Instrucciones Pre Anestesia, Instrucciones Post Anestesia, Consentimiento Informado De Anestesia, Preguntas Frecuentes
+- Contact Us
+
+New page to add: **"You're scheduled, what happens next"**, a single patient path that leads to forms, instructions and payment in order.
+
+## Practice facts
+
+- Name: Altitude Anesthesia Group
+- Address: 5600 W. 44th Ave, Suite 200, Denver, CO 80212
+- Phone: 720-500-3504
+- Areas served: Denver metro, Boulder, Golden, Colorado Springs, Fort Collins, Aurora
+- Team listed on the current site: Dr. Ryen Birkinbine, Dr. Taylor Gordon, Dr. Shaheen Moezzi, Dr. James Villalon, Dr. Sujin Yi, Serina King, Claudia Merjil.
+  Roles for Serina King and Claudia Merjil are not stated on the site.
+  Do not guess.
+
+## Anesthesia request form (referring dentists)
+
+This is how cases reach the practice, so the page matters.
+Referring dentists are not Curve patients, and the form includes patient details, so it will run on a HIPAA-compliant forms vendor chosen later.
+In the prototype: a page that explains the process, with a disabled "Request a case" button and a phone number.
+
+## Quality bar
+
+- Phone first.
+  Test at 380px wide before desktop.
+- Fast: static HTML, optimized images, no layout shift.
+- Accessible: semantic HTML, WCAG AA contrast, keyboard navigable, alt text.
+- Real HTML in the page source for every page (crawlers must be able to read it).
+- Page titles, meta descriptions, and local-business structured data.
+- Tone: calm, plain, reassuring.
+  No marketing hype.
+
+## Open questions (do not assume answers)
+
+- Which Curve features are switched on: Smart Forms, patient portal, Curve Pay?
+- Can a new patient reach forms from a public link, or must staff add them in Curve first?
+  This decides whether the site shows a "New patient forms" button or a "your link arrives by email or text" note.
+  Build the note version for now.
+- Will staff edit the site themselves?
+  If yes, the final build may move to WordPress or gain a small CMS.
+- Who signs off for the partners?
+- Brand assets: logo files, colors, team photos.
+  Use neutral placeholders until supplied.
+
+## Order of work
+
+1. Mirror the current site.
+   One Sonnet agent writes and runs a fetch script that saves every page into `reference/`: raw HTML, a clean text extract, images, the downloadable PDF forms, and a manifest of URL, fetch date and hash.
+   If the PDFs are Drive embeds that plain fetching cannot reach, fall back to a headless browser.
+   `reference/` sits outside the Astro build and never ships.
+   After this step, agents read `reference/` and do not fetch the live site.
+2. Template.
+   The orchestrator or one Opus agent builds the scaffold, base layout, navigation, content collection schema, i18n routing, `src/config/links.ts`, the homepage and one patient page, to settle look and tone.
+   Jordan reviews before anything else is built.
+3. Remaining pages.
+   One Sonnet agent per page converts the mirrored content to Markdown in the content collections, English and existing Spanish together, following the template.
+4. Carry-over check.
+   A script diffs the normalized text of each mirrored page against the built page.
+   Medical and legal pages must match word for word, and any difference is listed for Jordan.
+5. The "what happens next" page.
+   It has no source copy, so its short connective text is marked as a draft for Jordan to approve.
+6. Deploy the preview to GitHub Pages.
+   Jordan pushes.
+
+## Handover (later, not prototype work)
+
+The repo starts under Fox Dog's GitHub and transfers to the practice at launch, along with hosting and domain accounts in the practice's name.
+A README runbook for staff comes before launch.
+
+## Out of scope
+
+Custom Curve integration, payment processing code, new copywriting, photography, branding, advertising or search campaigns, legal review of consent and privacy text.
