@@ -478,7 +478,6 @@ async function main() {
 
   // 2. images
   const imgMap = new Map(); // base -> local relative path (from assets/images)
-  const imageEntries = new Map(); // base -> {servedUrl, name sources}
   const nameFor = new Map();
   for (const slug of slugs) {
     let n = 0;

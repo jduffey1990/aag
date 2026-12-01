@@ -1,0 +1,36 @@
+---
+import { t, type Lang } from '../i18n/ui';
+import { url } from '../lib/url';
+
+interface Props {
+  lang: Lang;
+  /** File name in public/pdfs/. */
+  file: string;
+}
+
+const { lang, file } = Astro.props;
+---
+
+<p class="pdf-download">
+  <a class="button button--secondary" href={url(`/pdfs/${file}`)} download>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+      <path
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"></path>
+    </svg>
+    <span>{t(lang, 'pdf.download')}</span>
+  </a>
+</p>
+
+<style>
+  .pdf-download {
+    max-width: var(--width-text);
+    margin: var(--space-6) 0 0;
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border);
+  }
+</style>

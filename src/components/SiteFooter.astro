@@ -1,0 +1,94 @@
+---
+import { PRACTICE } from '../config/site';
+import { t, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const { address: a } = PRACTICE;
+---
+
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name">{PRACTICE.name}</p>
+      <address class="site-footer__address">
+        {a.street}<br />
+        {a.unit}<br />
+        {a.city}, {a.region} {a.postalCode}
+      </address>
+    </div>
+    <dl class="site-footer__contact">
+      <div>
+        <dt>{t(lang, 'footer.phone')}</dt>
+        <dd><a href={PRACTICE.phone.href}>{PRACTICE.phone.display}</a></dd>
+      </div>
+      <div>
+        <dt>{t(lang, 'footer.fax')}</dt>
+        <dd>{PRACTICE.fax.display}</dd>
+      </div>
+      <div>
+        <dt>{t(lang, 'footer.email')}</dt>
+        <dd><a href={PRACTICE.email.href}>{PRACTICE.email.display}</a></dd>
+      </div>
+    </dl>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    --focus-color: var(--color-footer-text);
+    background: var(--color-footer-bg);
+    color: var(--color-footer-text);
+    padding-block: var(--space-6) var(--space-7);
+    font-size: 1rem;
+  }
+
+  .site-footer__inner {
+    display: grid;
+    gap: var(--space-5);
+  }
+
+  .site-footer__name {
+    margin: 0 0 var(--space-2);
+    font-weight: 700;
+    font-size: 1.125rem;
+  }
+
+  .site-footer__address {
+    font-style: normal;
+    color: var(--color-footer-muted);
+  }
+
+  .site-footer__contact {
+    display: grid;
+    gap: var(--space-2);
+    margin: 0;
+  }
+
+  /* Label above value: long Spanish labels and the email never collide. */
+  .site-footer__contact dt {
+    color: var(--color-footer-muted);
+    font-size: 0.9375rem;
+  }
+
+  .site-footer__contact dd {
+    margin: 0;
+  }
+
+  .site-footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--color-footer-text);
+    font-weight: 600;
+  }
+
+  @media (min-width: 40rem) {
+    .site-footer__inner {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

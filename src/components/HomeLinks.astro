@@ -1,0 +1,58 @@
+---
+// The home page's buttons to the main sections. Labels are UI strings.
+import { flattenNav } from '../config/nav';
+import { pageLabel, t, type Lang } from '../i18n/ui';
+import { url } from '../lib/url';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const KEYS = ['meet-the-team', 'for-patients', 'for-professionals', 'contact-us'];
+const items = KEYS.map((key) => {
+  const item = flattenNav().find((i) => i.key === key);
+  if (!item) throw new Error(`HomeLinks: "${key}" is not in src/config/nav.ts`);
+  return { label: pageLabel(lang, key), href: url(item.path[lang]) };
+});
+---
+
+<nav class="home-links" aria-label={t(lang, 'nav.quickLinks')}>
+  <ul>
+    {
+      items.map((i) => (
+        <li>
+          <a class="button button--secondary" href={i.href}>
+            {i.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<style>
+  .home-links {
+    max-width: var(--width-text);
+    margin-top: var(--space-6);
+  }
+
+  .home-links ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .home-links a {
+    width: 100%;
+  }
+
+  @media (min-width: 30rem) {
+    .home-links ul {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,42 @@
+---
+// One nested list of nav links. Rendered twice by SiteHeader (desktop bar
+// and mobile menu); each container styles it.
+import type { NavItem } from '../config/nav';
+import { pageLabel, type Lang } from '../i18n/ui';
+import { url } from '../lib/url';
+
+interface Props {
+  items: NavItem[];
+  lang: Lang;
+  /** Current URL path without the deploy base. */
+  path: string;
+  class?: string;
+}
+
+const { items, lang, path, class: className } = Astro.props;
+const homePath = lang === 'es' ? '/es/' : '/';
+---
+
+<ul class={className}>
+  {
+    items.map((item) => {
+      const href = item.path[lang];
+      const current = href === path;
+      const inSection = !current && href !== homePath && path.startsWith(href);
+      return (
+        <li class:list={[{ 'has-children': item.children?.length }]}>
+          <a
+            href={url(href)}
+            aria-current={current ? 'page' : undefined}
+            class:list={[{ 'in-section': inSection }]}
+          >
+            {pageLabel(lang, item.key)}
+          </a>
+          {item.children?.length ? (
+            <Astro.self items={item.children} lang={lang} path={path} class="submenu" />
+          ) : null}
+        </li>
+      );
+    })
+  }
+</ul>

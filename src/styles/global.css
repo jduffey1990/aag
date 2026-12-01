@@ -1,0 +1,264 @@
+/*
+  Site-wide styles. Phone first: base rules are for small screens, and
+  min-width media queries add the desktop layout.
+  Colors are tokens; every text/background pair used is WCAG AA or better.
+*/
+
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #eef4f7;
+  --color-text: #1d2b34;
+  --color-muted: #4d5f6b;
+  --color-heading: #12384b;
+  --color-accent: #0b5c80;
+  --color-accent-hover: #08445f;
+  --color-accent-soft: #e3f0f6;
+  --color-on-accent: #ffffff;
+  --color-border: #ccd9e0;
+  --color-notice-bg: #fdf4dc;
+  --color-notice-border: #9a7012;
+  --color-footer-bg: #14313f;
+  --color-footer-text: #ffffff;
+  --color-footer-muted: #c5d6df;
+  --focus-color: #0b5c80;
+
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --radius: 0.5rem;
+  --gutter: 1rem;
+  --width-text: 42rem;
+  --width-page: 72rem;
+  --tap: 3rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-heading);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin: 0 0 var(--space-4);
+}
+
+h2 {
+  font-size: 1.375rem;
+  margin: var(--space-6) 0 var(--space-3);
+}
+
+p {
+  margin: 0 0 var(--space-4);
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--width-page);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-2);
+  top: -10rem;
+  z-index: 100;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-weight: 600;
+  border-radius: var(--radius);
+}
+
+.skip-link:focus {
+  top: var(--space-2);
+  color: var(--color-on-accent);
+}
+
+/* Buttons are links styled as buttons; the site has no forms. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--tap);
+  padding: var(--space-2) var(--space-5);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  color: var(--color-on-accent);
+}
+
+.button--secondary {
+  background: var(--color-bg);
+  color: var(--color-accent);
+}
+
+.button--secondary:hover {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-hover);
+}
+
+/* The reading column: every page's content shares one centered measure,
+   so wide screens get even margins instead of an empty right half. */
+.column {
+  max-width: var(--width-text);
+  margin-inline: auto;
+}
+
+/* Page body rendered from Markdown. */
+.prose {
+  max-width: var(--width-text);
+}
+
+/* Sections after the first get a rule above them, so long instruction
+   pages scan as separate blocks on a phone. */
+.prose h2 {
+  font-size: 1.25rem;
+  letter-spacing: 0.01em;
+}
+
+.prose * + h2 {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border);
+}
+
+.prose h1 + h2 {
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* Headings that are all capitals in the source (see rehype-caps-headings)
+   are set as letter-spaced labels so they do not read as shouting. */
+.prose h1.is-caps {
+  font-size: 1.5rem;
+  letter-spacing: 0.03em;
+}
+
+.prose h2.is-caps {
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+}
+
+.prose > :last-child {
+  margin-bottom: 0;
+}
+
+.prose ul,
+.prose ol {
+  margin: 0 0 var(--space-4);
+  padding-left: 1.5rem;
+}
+
+.prose li + li {
+  margin-top: var(--space-2);
+}
+
+.main {
+  padding-block: var(--space-5) var(--space-7);
+}
+
+@media (min-width: 60rem) {
+  :root {
+    --gutter: 2rem;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  .prose h1.is-caps {
+    font-size: 1.875rem;
+  }
+
+  .main {
+    padding-block: var(--space-6) 4.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* The skip link moves focus to <main>; it needs no ring of its own. */
+.main:focus {
+  outline: none;
+}

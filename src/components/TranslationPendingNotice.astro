@@ -1,0 +1,30 @@
+---
+// Shown on a Spanish page that has no Spanish source (CLAUDE.md hard rule 7).
+import { t } from '../i18n/ui';
+---
+
+<div class="notice" role="note">
+  <p class="notice__title">{t('es', 'notice.translationPending.title')}</p>
+  <p>{t('es', 'notice.translationPending.body')}</p>
+</div>
+
+<style>
+  .notice {
+    max-width: var(--width-text);
+    margin-bottom: var(--space-5);
+    padding: var(--space-4);
+    background: var(--color-notice-bg);
+    border-left: 4px solid var(--color-notice-border);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 1rem;
+  }
+
+  .notice p {
+    margin: 0;
+  }
+
+  .notice__title {
+    font-weight: 700;
+    margin-bottom: var(--space-1) !important;
+  }
+</style>
