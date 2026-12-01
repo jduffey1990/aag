@@ -1,0 +1,52 @@
+# Builds the site, runs every check, and publishes the preview to GitHub Pages.
+# Runs on each push to main and on demand from the Actions tab.
+# One-time setup in the repo: Settings > Pages > Source = "GitHub Actions".
+name: Deploy preview
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Least privilege: read the code, publish to Pages, and prove this workflow's
+# identity to Pages.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# A newer push replaces a queued deploy, but a deploy already publishing finishes.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+      # A page that drifts from the practice's wording, a broken link or a
+      # dead flowchart path stops the deploy, so the preview never shows one.
+      - run: npm run check:carryover
+      - run: npm run check:links
+      - run: npm run check:flowchart
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
