@@ -23,6 +23,7 @@ It does not have its own clinic for patients to visit.
 
 - Astro, static output.
   No client-side JavaScript unless a component needs it.
+  One component needs it so far: the Contact Us map, whose small inline script creates the map only when the visitor opens it.
 - Content as Markdown in content collections, so it stays portable if the client later chooses WordPress.
 - Two languages, English and Spanish, as proper i18n routes (`/` and `/es/`).
 - Deploy the preview on GitHub Pages.
@@ -54,7 +55,7 @@ It does not have its own clinic for patients to visit.
 3. **No analytics, ad pixels or third-party trackers.**
    Healthcare site.
    Ask before adding any external script.
-   Two embeds from the current site are approved: the YouTube informational video on For Patients, loaded only when the visitor clicks, from `youtube-nocookie.com`, and the Google Map on Contact Us, lazy-loaded.
+   Two embeds from the current site are approved: the YouTube informational video on For Patients, loaded only when the visitor clicks, from `youtube-nocookie.com`, and the Google Map on Contact Us, which is created only when the visitor clicks "Show the map", so nothing loads from Google before that.
 4. **Forms and payments are links to Curve.**
    The practice runs Curve Dental.
    Curve's Smart Forms and payment tools handle both.
@@ -68,6 +69,9 @@ It does not have its own clinic for patients to visit.
    Use the existing Spanish pages.
    If an English page has no Spanish version, leave a visible TODO instead of translating.
    Every page still gets an `/es/` route: a page with no Spanish source shows the English text under a "translation pending" notice.
+   Exception, approved by Jordan on 2026-12-01 for the partner demo: non-medical pages (Home, Meet the Team and the profiles, Contact Us, For Patients, Payments, What happens next) carry a machine-translated Spanish body marked `draftTranslation: true`, which shows a "draft translation, pending review" notice.
+   The build refuses `draftTranslation` on any page whose English source is a PDF.
+   For Professionals stays pending, because it states oxygen supply requirements and a certification.
    Navigation and button labels may be translated, and are flagged for a native-speaker check.
 8. **Do not invent facts.**
    No made-up bios, credentials, photos, testimonials, reviews, prices or statistics.
@@ -116,6 +120,7 @@ This is how cases reach the practice, so the page matters.
 Referring dentists are not Curve patients, and the form includes patient details, so it will run on a HIPAA-compliant forms vendor chosen later.
 The current site offers two PDFs, one for cases in 2026 and one for 2027.
 In the prototype: each becomes a digital form screen with the same fields and wording as its PDF, and the PDF stays available as a download.
+The screen is split into two labelled parts where the PDF splits: "Office request" (page one) and "Patient health history" (the remaining pages), with a note that the second part will go to the patient directly.
 The form has no `action`, sends nothing over the network, stores nothing, and its submit button is disabled with a note that online submission is coming and a phone number.
 Keep it to the barest placeholder: plain inputs, with no validation, conditional logic, save or autofill behavior, because the vendor's form will replace it.
 Wiring it to the vendor is not prototype work.
@@ -149,6 +154,12 @@ The PDFs are in `reference/assets/pdfs/` and their extracted text is in `referen
 - Can a new patient reach forms from a public link, or must staff add them in Curve first?
   This decides whether the site shows a "New patient forms" button or a "your link arrives by email or text" note.
   Build the note version for now.
+- How does the anesthesia request form split between the vendor and Curve?
+  The PDF is two forms in one: page one is the referring office's request, and the remaining pages are a health history addressed to the patient.
+  Page one must go through the HIPAA forms vendor, because a referring dentist is not a Curve patient.
+  The health history could be a Curve Smart Form sent after staff add the patient in Curve, or a second vendor form sent to the patient automatically.
+  This depends on whether Smart Forms are switched on, and on how the health history is completed today (by the patient, or by the dental office with the patient present).
+  The prototype shows the two parts separately and claims neither route.
 - Will staff edit the site themselves?
   If yes, the final build may move to WordPress or gain a small CMS.
 - Who signs off for the partners?
@@ -162,15 +173,15 @@ The PDFs are in `reference/assets/pdfs/` and their extracted text is in `referen
    If the PDFs are Drive embeds that plain fetching cannot reach, fall back to a headless browser.
    `reference/` sits outside the Astro build and never ships.
    After this step, agents read `reference/` and do not fetch the live site.
-2. Template.
+2. Template (done 2026-11-30).
    The orchestrator or one Opus agent builds the scaffold, base layout, navigation, content collection schema, i18n routing, `src/config/links.ts`, the homepage and one patient page, to settle look and tone.
    Jordan reviews before anything else is built.
-3. Remaining pages.
+3. Remaining pages (done 2026-12-01).
    One Sonnet agent per page converts the mirrored content to Markdown in the content collections, English and existing Spanish together, following the template.
-4. Carry-over check.
+4. Carry-over check (done 2026-12-01, `npm run check:carryover`).
    A script diffs the normalized text of each mirrored page against the built page.
    Medical and legal pages must match word for word, and any difference is listed for Jordan.
-5. The "what happens next" page.
+5. The "what happens next" page (built 2026-12-01, wording not yet approved).
    It has no source copy, so its short connective text is marked as a draft for Jordan to approve.
 6. Deploy the preview to GitHub Pages.
    Jordan pushes.
