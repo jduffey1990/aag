@@ -1,0 +1,50 @@
+---
+// Links to a page's children in src/config/nav.ts, in nav order
+// (frontmatter `sectionLinks: true`).
+import { flattenNav } from '../config/nav';
+import { pageLabel, t, type Lang } from '../i18n/ui';
+import { url } from '../lib/url';
+
+interface Props {
+  lang: Lang;
+  /** The page whose children are listed. */
+  pageKey: string;
+}
+
+const { lang, pageKey } = Astro.props;
+const children = flattenNav().find((i) => i.key === pageKey)?.children ?? [];
+if (!children.length) {
+  throw new Error(`sectionLinks: "${pageKey}" has no children in src/config/nav.ts`);
+}
+---
+
+<nav class="section-links" aria-labelledby="section-links-title">
+  <h2 id="section-links-title">{t(lang, 'nav.inThisSection')}</h2>
+  <ul>
+    {
+      children.map((item) => (
+        <li>
+          <a class="button button--secondary" href={url(item.path[lang])}>
+            {pageLabel(lang, item.key)}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<style>
+  .section-links ul {
+    display: grid;
+    gap: var(--space-3);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .section-links a {
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+  }
+</style>

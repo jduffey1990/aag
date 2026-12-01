@@ -1,0 +1,376 @@
+---
+// An anesthesia request form screen, rendered from its data file
+// (src/data/anesthesia-request-forms/). A placeholder until the practice
+// picks a HIPAA-compliant forms vendor (CLAUDE.md "Anesthesia request form"):
+// it has no action or method, its inputs have no names, it ships no script,
+// and its only submit button (RequestFormSubmit.astro, outside this
+// element) is disabled. Rendered inside the page's [data-carryover] element,
+// so everything visible here is source text from the PDF, except the part
+// headings and the Part 2 note, which are UI text marked data-carryover-skip
+// (the carry-over report lists them).
+import type { FormPart, FormSection, RequestFormData } from '../data/anesthesia-request-forms/types';
+import { t, type Lang, type UiKey } from '../i18n/ui';
+import Field from './RequestFormField.astro';
+import Text from './RequestFormText.astro';
+
+interface Props {
+  form: RequestFormData;
+  /** Accessible name of the form. */
+  label: string;
+  /** Page language, for the part headings. The form's own text is English. */
+  lang: Lang;
+}
+
+const { form, label, lang } = Astro.props;
+const uiLang = lang === 'en' ? undefined : lang;
+
+const PARTS: Record<FormPart, { heading: UiKey; note?: UiKey }> = {
+  office: { heading: 'requestForm.part.office' },
+  patient: { heading: 'requestForm.part.patient', note: 'requestForm.part.patientNote' },
+};
+
+// Consecutive sections with the same `part` form one part, in data order.
+const parts: { part: FormPart; sections: FormSection[] }[] = [];
+for (const section of form.sections) {
+  const last = parts[parts.length - 1];
+  if (last?.part === section.part) last.sections.push(section);
+  else parts.push({ part: section.part, sections: [section] });
+}
+---
+
+<form id={form.id} class="rf" aria-label={label} autocomplete="off" novalidate>
+  {
+    parts.map(({ part, sections }) => {
+      const headingId = `${form.id}-part-${part}`;
+      const note = PARTS[part].note;
+      return (
+        <section class="rf-part" aria-labelledby={headingId}>
+          <h2 id={headingId} class="rf-part__heading" lang={uiLang} data-carryover-skip>
+            {t(lang, PARTS[part].heading)}
+          </h2>
+          {note && (
+            <p class="rf-part__note" lang={uiLang} data-carryover-skip>
+              {t(lang, note)}
+            </p>
+          )}
+          {sections.map((section) => (
+            <div class="rf-section" lang={section.lang}>
+              {section.blocks.map((block) => {
+                switch (block.type) {
+                  case 'heading': {
+                    // One level below the part heading.
+                    const H = block.level === 2 ? 'h3' : 'h4';
+                    return (
+                      <H id={block.id} class={`rf-h${block.level}`}>
+                        <Text parts={block.text} />
+                      </H>
+                    );
+                  }
+                  case 'paragraph':
+                    return (
+                      <p>
+                        <Text parts={block.text} />
+                      </p>
+                    );
+                  case 'lines':
+                    return (
+                      <p class="rf-lines">
+                        {block.lines.map((line, i) => (
+                          <>
+                            {i > 0 && <br />}
+                            <Text parts={line} />
+                          </>
+                        ))}
+                      </p>
+                    );
+                  case 'list':
+                    return (
+                      <ol class="rf-list">
+                        {block.items.map((item) => (
+                          <li>
+                            {item.map((line, i) => (
+                              <>
+                                {i > 0 && <br />}
+                                <Text parts={line} />
+                              </>
+                            ))}
+                          </li>
+                        ))}
+                      </ol>
+                    );
+                  case 'fees':
+                    return (
+                      <dl class="rf-fees">
+                        {block.rows.map((row) => (
+                          <>
+                            <dt>{row.term}</dt>
+                            <dd>{row.value}</dd>
+                          </>
+                        ))}
+                      </dl>
+                    );
+                  case 'field':
+                    return <Field field={block.field} />;
+                  case 'row':
+                    return (
+                      <div class="rf-row">
+                        {block.label && (
+                          <p id={block.label.id} class="rf-row-label">
+                            {block.label.text}
+                          </p>
+                        )}
+                        <div class="rf-row-fields">
+                          {block.fields.map((field) => (
+                            <Field field={field} />
+                          ))}
+                        </div>
+                      </div>
+                    );
+                  case 'choices':
+                    return (
+                      <fieldset class="rf-choices">
+                        <legend id={`${block.id}-legend`} class="rf-legend">
+                          <Text parts={block.legend} />
+                        </legend>
+                        {block.field && <Field field={block.field} />}
+                        <div class="rf-options">
+                          {block.options.map((option, i) => (
+                            <label class="rf-check">
+                              <input type="checkbox" id={`${block.id}-${i + 1}`} autocomplete="off" />
+                              <span>{option}</span>
+                            </label>
+                          ))}
+                        </div>
+                      </fieldset>
+                    );
+                  case 'conditions':
+                    return (
+                      <table class="rf-conditions">
+                        <thead>
+                          <tr>
+                            <th scope="col">{block.heading}</th>
+                            {block.columns.map((col, ci) => (
+                              <th scope="col" id={`${block.id}-col-${ci + 1}`} class="rf-col">
+                                {col}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {block.rows.map((row) => (
+                            <tr>
+                              <th scope="row" id={row.id} class="rf-condition">
+                                {row.label}
+                              </th>
+                              {block.columns.map((_, ci) => (
+                                <td class="rf-col">
+                                  <label class="rf-cell">
+                                    <input
+                                      type="checkbox"
+                                      id={`${row.id}-${ci + 1}`}
+                                      autocomplete="off"
+                                      aria-labelledby={`${row.id} ${block.id}-col-${ci + 1}`}
+                                    />
+                                  </label>
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                          <tr>
+                            <td colspan="3" class="rf-explanation">
+                              <Field
+                                field={{
+                                  id: block.explanation.id,
+                                  label: block.explanation.label ? [block.explanation.label] : undefined,
+                                  context: block.explanation.context,
+                                }}
+                              />
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    );
+                }
+              })}
+            </div>
+          ))}
+        </section>
+      );
+    })
+  }
+</form>
+
+<style>
+  .rf {
+    max-width: var(--width-text);
+    margin-top: var(--space-5);
+  }
+
+  .rf-part + .rf-part {
+    margin-top: var(--space-7);
+  }
+
+  .rf-part__heading {
+    margin: 0 0 var(--space-5);
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-accent-soft);
+    border-left: 4px solid var(--color-accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 1.375rem;
+  }
+
+  /* Same look as the notice above the form. */
+  .rf-part__note {
+    margin: 0 0 var(--space-5);
+    padding: var(--space-4);
+    background: var(--color-notice-bg);
+    border-left: 4px solid var(--color-notice-border);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 1rem;
+  }
+
+  .rf-section + .rf-section {
+    margin-top: var(--space-6);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .rf-h2 {
+    font-size: 1.25rem;
+    margin: 0 0 var(--space-4);
+  }
+
+  .rf-h3 {
+    font-size: 1.125rem;
+    color: var(--color-heading);
+    line-height: 1.25;
+    margin: var(--space-5) 0 var(--space-2);
+  }
+
+  .rf-lines {
+    margin-top: var(--space-5);
+  }
+
+  .rf-list {
+    margin: 0 0 var(--space-4);
+    padding-left: 1.5rem;
+  }
+
+  .rf-list li + li {
+    margin-top: var(--space-2);
+  }
+
+  .rf-fees {
+    margin: 0 0 var(--space-4);
+  }
+
+  .rf-fees dt {
+    font-weight: 600;
+  }
+
+  .rf-fees dd {
+    margin: 0 0 var(--space-2) var(--space-4);
+  }
+
+  .rf-row {
+    margin: 0;
+  }
+
+  .rf-row-label {
+    margin: 0 0 var(--space-1);
+    font-weight: 600;
+    color: var(--color-heading);
+  }
+
+  .rf-row-fields {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--space-5);
+  }
+
+  .rf-row-fields > :global(.rf-field--full) {
+    flex: 1 1 16rem;
+  }
+
+  .rf-choices {
+    margin: 0 0 var(--space-4);
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+
+  .rf-legend {
+    padding: 0;
+    margin-bottom: var(--space-1);
+    font-weight: 600;
+    color: var(--color-heading);
+  }
+
+  .rf-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+  }
+
+  .rf-check {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--tap);
+    cursor: pointer;
+  }
+
+  .rf-check input,
+  .rf-cell input {
+    width: 1.5rem;
+    height: 1.5rem;
+    margin: 0;
+    accent-color: var(--color-accent);
+  }
+
+  .rf-conditions {
+    width: 100%;
+    margin: 0 0 var(--space-4);
+    border-collapse: collapse;
+  }
+
+  .rf-conditions th {
+    text-align: left;
+    color: var(--color-heading);
+  }
+
+  .rf-conditions thead th {
+    padding: var(--space-2) var(--space-2) var(--space-2) 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .rf-condition {
+    font-weight: 400;
+    padding: 0 var(--space-2) 0 0;
+  }
+
+  .rf-conditions tbody tr + tr > * {
+    border-top: 1px solid var(--color-border);
+  }
+
+  .rf-conditions .rf-col {
+    width: 4rem;
+    text-align: center;
+  }
+
+  .rf-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--tap);
+    cursor: pointer;
+  }
+
+  .rf-explanation {
+    padding: var(--space-3) 0 0;
+  }
+
+  .rf-explanation :global(.rf-field) {
+    margin-bottom: 0;
+  }
+</style>

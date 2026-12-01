@@ -1,0 +1,73 @@
+---
+// One box of the Sick Child Flowchart and everything under it, as nested
+// lists: the "whole flowchart as text" view. Recursive through Astro.self.
+// A reference box ("See 'Cough'") is printed as text and not expanded.
+import type { Flowchart } from '../data/sick-child-flowchart/types';
+
+interface Props {
+  chart: Flowchart;
+  nodeId: string;
+}
+
+const { chart, nodeId } = Astro.props;
+const node = chart.nodes[nodeId]!;
+---
+
+<span class:list={['fc-tree__box', node.kind === 'outcome' && `fc-tree__box--${node.tone}`]}>{node.text}</span>
+{node.kind !== 'reference' && node.footnote && <span class="fc-tree__note">{node.footnote}</span>}
+{
+  node.kind === 'question' && (
+    <ul>
+      {node.answers.map((answer) =>
+        answer.label ? (
+          <li>
+            <span class="fc-tree__label">{answer.label}</span>
+            <ul>
+              <li>
+                <Astro.self chart={chart} nodeId={answer.next} />
+              </li>
+            </ul>
+          </li>
+        ) : (
+          <li>
+            <Astro.self chart={chart} nodeId={answer.next} />
+          </li>
+        ),
+      )}
+    </ul>
+  )
+}
+
+<style>
+  .fc-tree__box {
+    font-weight: 600;
+    color: var(--color-heading);
+  }
+
+  .fc-tree__box--reschedule {
+    color: #8c1d18;
+  }
+
+  .fc-tree__box--keep {
+    color: #1e5c22;
+  }
+
+  .fc-tree__note {
+    display: block;
+    font-size: 1rem;
+    color: var(--color-muted);
+  }
+
+  .fc-tree__label {
+    font-style: italic;
+  }
+
+  ul {
+    margin: var(--space-1) 0 0;
+    padding-left: 1.25rem;
+  }
+
+  li + li {
+    margin-top: var(--space-1);
+  }
+</style>

@@ -1,0 +1,98 @@
+---
+// One input of a request form. Deliberately inert (CLAUDE.md hard rules 1
+// and 2): no `name`, so nothing is ever part of a submission; autocomplete
+// and spellcheck off, so the browser neither fills in nor sends patient
+// details to a spelling service; no `required` or patterns, so there is no
+// validation.
+import type { Field } from '../data/anesthesia-request-forms/types';
+import Text from './RequestFormText.astro';
+
+interface Props {
+  field: Field;
+}
+
+const { field } = Astro.props;
+const { id, label, labelAfter, kind = 'text', rows, width = 'full', context = [] } = field;
+const labelId = `${id}-label`;
+const afterId = `${id}-after`;
+// Context ids name the input together with its own label; without context,
+// <label for> alone names it.
+const labelledBy = context.length
+  ? [...context, ...(label ? [labelId] : []), ...(labelAfter ? [afterId] : [])].join(' ')
+  : undefined;
+const common = {
+  id,
+  autocomplete: 'off',
+  spellcheck: 'false' as const,
+  'aria-labelledby': labelledBy,
+  class: `rf-input rf-input--${width}`,
+};
+---
+
+<div class:list={['rf-field', `rf-field--${width}`]}>
+  {
+    label && (
+      <label id={labelId} for={id} class="rf-label">
+        <Text parts={label} />
+      </label>
+    )
+  }
+  <span class="rf-control">
+    {kind === 'textarea' ? <textarea {...common} rows={rows ?? 3} /> : <input {...common} type={kind} />}
+    {
+      labelAfter && (
+        <label id={afterId} for={id} class="rf-after">
+          {labelAfter}
+        </label>
+      )
+    }
+  </span>
+</div>
+
+<style>
+  .rf-field {
+    margin: 0 0 var(--space-4);
+  }
+
+  .rf-label {
+    display: block;
+    margin-bottom: var(--space-1);
+    font-weight: 600;
+    color: var(--color-heading);
+  }
+
+  .rf-control {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .rf-input {
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
+    font-size: 1rem;
+  }
+
+  .rf-input--full {
+    width: 100%;
+  }
+
+  .rf-input--narrow {
+    width: 7rem;
+  }
+
+  textarea.rf-input {
+    resize: vertical;
+    line-height: 1.5;
+  }
+
+  .rf-input:focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 1px;
+  }
+</style>

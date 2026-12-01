@@ -1,0 +1,68 @@
+---
+// A YouTube video as a play card (frontmatter `video`). CLAUDE.md hard rule 3:
+// nothing loads from YouTube until the visitor clicks, and only from
+// youtube-nocookie.com. No iframe and no thumbnail, so the page itself makes
+// no request to YouTube. The click opens the nocookie player in a new tab.
+// The player refuses to play without a Referer ("Error 153"), so the link
+// sends the page origin explicitly whatever the site's default policy.
+import { t, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  youtubeId: string;
+  title: string;
+}
+
+const { lang, youtubeId, title } = Astro.props;
+const href = `https://www.youtube-nocookie.com/embed/${youtubeId}`;
+---
+
+<p class="video">
+  <a class="video__card" href={href} target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin">
+    <svg class="video__play" viewBox="0 0 48 48" width="56" height="56" aria-hidden="true" focusable="false">
+      <circle cx="24" cy="24" r="23" fill="currentColor"></circle>
+      <path d="M19 15.5v17l14-8.5z" fill="var(--color-heading)"></path>
+    </svg>
+    <span class="video__title">{title}</span>
+    <span class="video__hint">{t(lang, 'video.newTab')}</span>
+  </a>
+</p>
+
+<style>
+  .video {
+    max-width: var(--width-text);
+    margin: var(--space-6) 0 0;
+  }
+
+  /* Fixed 16:9 box, the shape of the player it stands in for. */
+  .video__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    aspect-ratio: 16 / 9;
+    padding: var(--space-4);
+    border-radius: var(--radius);
+    background: var(--color-heading);
+    color: var(--color-on-accent);
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .video__card:hover {
+    background: var(--color-accent-hover);
+    color: var(--color-on-accent);
+  }
+
+  .video__title {
+    font-weight: 700;
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+
+  .video__hint {
+    font-size: 0.9375rem;
+    color: var(--color-footer-muted);
+  }
+</style>

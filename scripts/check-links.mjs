@@ -8,6 +8,12 @@
 //   node scripts/check-links.mjs --allow-missing-pages
 // lists them without failing. Missing assets (images, CSS, PDFs) and links
 // without the base always fail.
+//
+// Language rule: a page under /es/ must not link to an English page that has
+// a Spanish counterpart (a translation-pending page shows an English body, and
+// its links must still stay in Spanish). The counterpart of each page is read
+// from its <link rel="alternate" hreflang="es">. The language switcher, an
+// <a> with an hreflang attribute, is the one deliberate exception.
 
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -26,6 +32,29 @@ function htmlFiles(dir) {
     if (statSync(full).isDirectory()) return htmlFiles(full);
     return name.endsWith('.html') ? [full] : [];
   });
+}
+
+const hasAttr = (node, name) => node.attrs?.some((a) => a.name === name);
+const getAttr = (node, name) => node.attrs?.find((a) => a.name === name)?.value;
+
+/** Every <a> element in the tree. */
+function* anchors(node) {
+  if (node.nodeName === 'a') yield node;
+  for (const child of node.childNodes ?? []) yield* anchors(child);
+  if (node.content) yield* anchors(node.content); // <template>
+}
+
+/** The page's own Spanish URL (alternate hreflang="es"), as a site-root path. */
+function spanishAlternate(doc) {
+  const stack = [doc];
+  while (stack.length) {
+    const node = stack.pop();
+    if (node.nodeName === 'link' && getAttr(node, 'rel') === 'alternate' && getAttr(node, 'hreflang') === 'es') {
+      return new URL(getAttr(node, 'href')).pathname;
+    }
+    stack.push(...(node.childNodes ?? []));
+  }
+  return null;
 }
 
 function* refs(node) {
@@ -47,12 +76,31 @@ function target(ref) {
 }
 
 const failures = [];
+const docs = new Map();
+for (const file of htmlFiles(DIST).sort()) {
+  const page = '/' + relative(DIST, file).split(sep).join('/');
+  docs.set(page, parseHtml(readFileSync(file, 'utf8')));
+}
+/** English page path (with base) -> its Spanish path, for every English page that has one. */
+const spanishFor = new Map();
+for (const [page, doc] of docs) {
+  const es = spanishAlternate(doc);
+  if (es && !page.startsWith('/es/')) spanishFor.set(BASE.slice(0, -1) + page.replace(/index\.html$/, ''), es);
+}
 const missingPages = new Map();
 let checked = 0;
 
-for (const file of htmlFiles(DIST).sort()) {
-  const page = '/' + relative(DIST, file).split(sep).join('/');
-  for (const ref of refs(parseHtml(readFileSync(file, 'utf8')))) {
+for (const [page, doc] of docs) {
+  if (page.startsWith('/es/')) {
+    for (const a of anchors(doc)) {
+      const href = getAttr(a, 'href');
+      if (href === undefined || hasAttr(a, 'hreflang')) continue;
+      const path = href.split(/[?#]/)[0];
+      const es = spanishFor.get(path);
+      if (es) failures.push(`${page}: links to English page "${path}", which has the Spanish page "${es}"`);
+    }
+  }
+  for (const ref of refs(doc)) {
     if (!isInternal(ref)) continue;
     checked++;
     if (!ref.startsWith(BASE)) {

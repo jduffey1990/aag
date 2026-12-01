@@ -1,0 +1,55 @@
+---
+// The request form's submit button: permanently disabled, with the reason
+// next to it. It sits outside [data-carryover] (UI text, not source text)
+// and joins its form through the `form` attribute. A disabled default
+// button also blocks implicit submission (Enter in a text field).
+import { PRACTICE } from '../config/site';
+import { t, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  formId: string;
+}
+
+const { lang, formId } = Astro.props;
+const noteId = `${formId}-submit-note`;
+---
+
+<div class="rf-submit">
+  <button type="submit" form={formId} class="button rf-submit__button" disabled aria-describedby={noteId}>
+    {t(lang, 'requestForm.submit')}
+  </button>
+  <p id={noteId} class="rf-submit__note">
+    {t(lang, 'requestForm.submitNote')}
+    <a href={PRACTICE.phone.href} class="rf-submit__phone">{PRACTICE.phone.display}</a>.
+  </p>
+</div>
+
+<style>
+  .rf-submit {
+    max-width: var(--width-text);
+    margin-top: var(--space-5);
+  }
+
+  .rf-submit__button {
+    font: inherit;
+    font-weight: 600;
+  }
+
+  .rf-submit__button:disabled {
+    background: var(--color-surface);
+    border-color: var(--color-border);
+    color: var(--color-muted);
+    cursor: not-allowed;
+  }
+
+  .rf-submit__note {
+    margin: var(--space-2) 0 0;
+    font-size: 1rem;
+    color: var(--color-muted);
+  }
+
+  .rf-submit__phone {
+    white-space: nowrap;
+  }
+</style>

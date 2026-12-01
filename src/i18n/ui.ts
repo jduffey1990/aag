@@ -42,6 +42,38 @@ const en = {
   'page.pediatric-patient-selection': 'Pediatric Patient Selection',
   'page.sick-child-flowchart': 'Sick Child Flowchart',
   'page.contact-us': 'Contact Us',
+
+  // Page parts declared in frontmatter (src/content.config.ts).
+  'notice.draft.title': 'Draft copy, pending approval',
+  'notice.draft.body': 'The practice has not yet approved the wording on this page.',
+  'nav.inThisSection': 'In this section',
+  'video.newTab': 'Opens on YouTube in a new tab',
+  'map.title': 'Google Map showing our address',
+  'map.open': 'Open in Google Maps',
+  'map.show': 'Show the map',
+  'map.showHint': 'Loads a map from Google',
+  'curve.pay.label': 'Pay online',
+  'curve.pay.pending': 'Online payment is coming. Until then, call us with any questions about payment:',
+  // Anesthesia request forms (src/components/RequestForm*.astro).
+  'requestForm.notice.title': 'Online submission is not available yet',
+  'requestForm.notice.body':
+    'Nothing typed into this form can be sent. Please download the PDF instead, or call us at',
+  'requestForm.notice.download': 'Download the PDF',
+  'requestForm.part.office': 'Part 1: Office request',
+  'requestForm.part.patient': 'Part 2: Patient health history and financial agreement',
+  'requestForm.part.patientNote':
+    'This part will be sent to the patient directly once online submission is available. It is shown here for reference.',
+  'requestForm.submit': 'Submit request',
+  'requestForm.submitNote':
+    'Online submission is not available yet. Please download the PDF instead, or call us at',
+
+  // Sick Child Flowchart (src/components/SickChildFlowchart.astro).
+  'flowchart.heading': 'Step by step',
+  'flowchart.start': 'Choose a symptom to start.',
+  'flowchart.trail': 'Your answers so far',
+  'flowchart.back': 'Back',
+  'flowchart.startOver': 'Start over',
+  'flowchart.wholeText': 'See the whole flowchart as text',
 } as const;
 
 export type UiKey = keyof typeof en;
@@ -84,6 +116,35 @@ const es: Record<UiKey, string> = {
   'page.pediatric-patient-selection': 'Selección de pacientes pediátricos',
   'page.sick-child-flowchart': 'Diagrama de flujo para niños enfermos',
   'page.contact-us': 'Contáctenos',
+
+  'notice.draft.title': 'Borrador, pendiente de aprobación',
+  'notice.draft.body': 'El consultorio aún no ha aprobado el texto de esta página.',
+  'nav.inThisSection': 'En esta sección',
+  'video.newTab': 'Se abre en YouTube en una pestaña nueva',
+  'map.title': 'Mapa de Google con nuestra dirección',
+  'map.open': 'Abrir en Google Maps',
+  'map.show': 'Mostrar el mapa',
+  'map.showHint': 'Carga un mapa de Google',
+  'curve.pay.label': 'Pagar en línea',
+  'curve.pay.pending': 'El pago en línea estará disponible pronto. Mientras tanto, llámenos si tiene preguntas sobre el pago:',
+  'requestForm.notice.title': 'El envío en línea aún no está disponible',
+  'requestForm.notice.body':
+    'Nada de lo que escriba en este formulario se puede enviar. Descargue el PDF o llámenos al',
+  'requestForm.notice.download': 'Descargar el PDF',
+  'requestForm.part.office': 'Parte 1: Solicitud del consultorio',
+  'requestForm.part.patient': 'Parte 2: Historial de salud del paciente y acuerdo financiero',
+  'requestForm.part.patientNote':
+    'Esta parte se enviará directamente al paciente cuando el envío en línea esté disponible. Se muestra aquí como referencia.',
+  'requestForm.submit': 'Enviar solicitud',
+  'requestForm.submitNote':
+    'El envío en línea aún no está disponible. Descargue el PDF o llámenos al',
+
+  'flowchart.heading': 'Paso a paso',
+  'flowchart.start': 'Elija un síntoma para comenzar.',
+  'flowchart.trail': 'Sus respuestas hasta ahora',
+  'flowchart.back': 'Atrás',
+  'flowchart.startOver': 'Empezar de nuevo',
+  'flowchart.wholeText': 'Ver todo el diagrama de flujo como texto',
 };
 
 const DICT: Record<Lang, Record<UiKey, string>> = { en, es };

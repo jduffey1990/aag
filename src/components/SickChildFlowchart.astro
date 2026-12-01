@@ -1,0 +1,252 @@
+---
+// The Sick Child Flowchart as a click-through, with no JavaScript.
+//
+// Every step is its own <section> with an id; answers are in-page links to
+// the next step, and CSS shows only the step named in the URL fragment
+// (:target). The start step comes last in the DOM so a targeted step can
+// hide it with the sibling combinator. Browser Back and Forward step through
+// the history as usual, and every step also has its own Back and Start over
+// links. Without CSS every step is shown in order, which still reads.
+//
+// Steps come from src/data/sick-child-flowchart/ via unroll(), which gives a
+// box reached by two routes one step per route, so "Back" and the trail of
+// answers are fixed for each step. scripts/check-flowchart.mjs walks the
+// built page through every path against the same data.
+import { FLOWCHART } from '../data/sick-child-flowchart/flowchart.mjs';
+import { START_ID, unroll } from '../data/sick-child-flowchart/tree.mjs';
+import { t, type Lang } from '../i18n/ui';
+import Tree from './SickChildFlowchartTree.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+// The chart has no Spanish source, so its text is English on both routes.
+const chartLang = lang === 'en' ? undefined : 'en';
+const steps = unroll(FLOWCHART);
+const start = steps.find((s) => s.id === START_ID)!;
+const rest = steps.filter((s) => s !== start);
+---
+
+<section class="fc" aria-labelledby="fc-heading">
+  <h2 id="fc-heading">{t(lang, 'flowchart.heading')}</h2>
+
+  <div class="fc-steps">
+    {
+      rest.map((step) => {
+        const node = step.node!;
+        const headingId = `${step.id}-h`;
+        return (
+          <section id={step.id} class="fc-step" aria-labelledby={headingId} data-step data-kind={node.kind}>
+            {step.trail.length > 0 && (
+              <div class="fc-trail">
+                <p class="fc-trail__title">{t(lang, 'flowchart.trail')}</p>
+                <ol class="fc-trail__list" lang={chartLang}>
+                  {step.trail.map((item) => (
+                    <li>
+                      {item.question} <strong>{item.answer}</strong>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
+
+            <h3
+              id={headingId}
+              lang={chartLang}
+              class:list={['fc-box', node.kind === 'outcome' ? `fc-box--${node.tone}` : 'fc-box--question']}
+            >
+              {node.text}
+            </h3>
+            {node.kind !== 'reference' && node.footnote && (
+              <p class="fc-footnote" lang={chartLang}>
+                {node.footnote}
+              </p>
+            )}
+
+            {step.choices.length > 0 && (
+              <ul class="fc-choices" lang={chartLang}>
+                {step.choices.map((choice) => (
+                  <li>
+                    <a class="button button--secondary fc-choice" href={`#${choice.targetId}`} data-answer>
+                      {choice.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            <p class="fc-nav">
+              <a class="fc-nav__link" href={`#${step.parentId}`} data-back>
+                <span aria-hidden="true">←</span> {t(lang, 'flowchart.back')}
+              </a>
+              <a class="fc-nav__link" href={`#${START_ID}`} data-restart>
+                {t(lang, 'flowchart.startOver')}
+              </a>
+            </p>
+          </section>
+        );
+      })
+    }
+
+    <section id={START_ID} class="fc-step fc-start" aria-labelledby={`${START_ID}-h`} data-step data-kind="start">
+      <h3 id={`${START_ID}-h`} class="fc-prompt">{t(lang, 'flowchart.start')}</h3>
+      <ul class="fc-choices" lang={chartLang}>
+        {
+          start.choices.map((choice) => (
+            <li>
+              <a class="button button--secondary fc-choice" href={`#${choice.targetId}`} data-answer>
+                {choice.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </div>
+
+  <details class="fc-text">
+    <summary>{t(lang, 'flowchart.wholeText')}</summary>
+    <ul class="fc-text__list" lang={chartLang}>
+      {
+        FLOWCHART.starts.map((id) => (
+          <li>
+            <Tree chart={FLOWCHART} nodeId={id} />
+          </li>
+        ))
+      }
+    </ul>
+  </details>
+</section>
+
+<style>
+  .fc {
+    max-width: var(--width-text);
+    margin-top: var(--space-6);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .fc > h2 {
+    margin-top: 0;
+  }
+
+  /* One step at a time: the step named in the URL fragment, or the start. */
+  .fc-step {
+    display: none;
+    scroll-margin-top: var(--space-4);
+    padding: var(--space-4);
+    background: var(--color-surface);
+    border-radius: var(--radius);
+  }
+
+  .fc-start,
+  .fc-step:target {
+    display: block;
+  }
+
+  .fc-step:target ~ .fc-start {
+    display: none;
+  }
+
+  .fc-trail {
+    margin-bottom: var(--space-4);
+    font-size: 1rem;
+    color: var(--color-muted);
+  }
+
+  .fc-trail__title {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  .fc-trail__list {
+    margin: var(--space-1) 0 0;
+    padding-left: 1.5rem;
+  }
+
+  .fc-trail__list strong {
+    color: var(--color-text);
+  }
+
+  .fc-box,
+  .fc-prompt {
+    margin: 0 0 var(--space-4);
+    font-size: 1.375rem;
+  }
+
+  .fc-box--reschedule,
+  .fc-box--keep {
+    padding: var(--space-4);
+    border-left: 6px solid;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    background: var(--color-bg);
+  }
+
+  .fc-box--reschedule {
+    border-color: #b3261e;
+    color: #8c1d18;
+  }
+
+  .fc-box--keep {
+    border-color: #2e7d32;
+    color: #1e5c22;
+  }
+
+  .fc-footnote {
+    margin: calc(-1 * var(--space-2)) 0 var(--space-4);
+    font-size: 1rem;
+    color: var(--color-muted);
+  }
+
+  .fc-choices {
+    display: grid;
+    gap: var(--space-3);
+    margin: 0 0 var(--space-4);
+    padding: 0;
+    list-style: none;
+  }
+
+  .fc-choice {
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .fc-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+    margin: 0;
+  }
+
+  .fc-nav__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    min-height: var(--tap);
+    font-weight: 600;
+  }
+
+  .fc-text {
+    margin-top: var(--space-5);
+  }
+
+  .fc-text summary {
+    /* Keeps the native disclosure marker; padding makes a 48px target. */
+    padding-block: var(--space-2);
+    font-weight: 600;
+    color: var(--color-accent);
+    cursor: pointer;
+  }
+
+  .fc-text__list {
+    margin: var(--space-3) 0 0;
+    padding-left: 1.25rem;
+  }
+
+  .fc-text__list > li + li {
+    margin-top: var(--space-4);
+  }
+</style>

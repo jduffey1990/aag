@@ -3,13 +3,22 @@
 // The body is wrapped in [data-carryover]: the carry-over check compares
 // only what is inside it against the page's source, so nothing else
 // (navigation, notices, buttons) may go inside it.
+// PageWidget at="inside" adds only source text there (the request forms).
 import { Image } from 'astro:assets';
 import { render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import HomeLinks from '../components/HomeLinks.astro';
 import PdfDownload from '../components/PdfDownload.astro';
+import PageWidget from '../components/PageWidget.astro';
 import TranslationPendingNotice from '../components/TranslationPendingNotice.astro';
+import Notice from '../components/Notice.astro';
+import SectionLinks from '../components/SectionLinks.astro';
+import LocalizedBody from '../components/LocalizedBody.astro';
+import VideoLink from '../components/VideoLink.astro';
+import MapEmbed from '../components/MapEmbed.astro';
+import CurveActionButton from '../components/CurveActionButton.astro';
+import { t } from '../i18n/ui';
 import { assertSingleLeadingH1, breadcrumbsFor, getSite, type ResolvedPage } from '../lib/pages';
 import { practiceJsonLd } from '../lib/structured-data';
 
@@ -31,6 +40,7 @@ assertSingleLeadingH1(page, headings);
 
 const isHome = page.key === 'home';
 const { hero, pdf } = page.content.data;
+const { draft, sectionLinks, video, map, curveAction } = page.content.data;
 ---
 
 <BaseLayout
@@ -45,6 +55,8 @@ const { hero, pdf } = page.content.data;
     <div class="column">
       <Breadcrumb lang={page.lang} crumbs={breadcrumbsFor(page.path, page.lang)} />
       {page.translationPending && <TranslationPendingNotice />}
+      {draft && <Notice title={t(page.lang, 'notice.draft.title')} body={t(page.lang, 'notice.draft.body')} />}
+      <PageWidget at="before" page={page} />
       <div
         class="page-content"
         data-carryover
@@ -54,7 +66,7 @@ const { hero, pdf } = page.content.data;
         {
           hero && (
             <Image
-              class="hero"
+              class:list={["hero", { portrait: hero.src.height > hero.src.width }]}
               src={hero.src}
               alt={hero.alt}
               widths={[480, 800, 1344]}
@@ -65,11 +77,17 @@ const { hero, pdf } = page.content.data;
           )
         }
         <div class="prose">
-          <Content />
+          <LocalizedBody lang={page.lang}><Content /></LocalizedBody>
         </div>
+        <PageWidget at="inside" page={page} />
       </div>
+      <PageWidget at="after" page={page} />
       {pdf && <PdfDownload lang={page.lang} file={pdf} />}
       {isHome && <HomeLinks lang={page.lang} />}
+      {curveAction && <CurveActionButton lang={page.lang} action={curveAction} />}
+      {sectionLinks && <SectionLinks lang={page.lang} pageKey={page.key} />}
+      {video && <VideoLink lang={page.lang} {...video} />}
+      {map && <MapEmbed lang={page.lang} {...map} />}
     </div>
   </div>
 </BaseLayout>
@@ -79,5 +97,10 @@ const { hero, pdf } = page.content.data;
     width: 100%;
     max-width: var(--width-text);
     margin-bottom: var(--space-5);
+  }
+
+  /* Portrait photos (team profiles) stay a modest size instead of filling the column. */
+  .portrait {
+    max-width: 20rem;
   }
 </style>

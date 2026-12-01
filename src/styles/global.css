@@ -262,3 +262,32 @@ p {
 .main:focus {
   outline: none;
 }
+
+/* A list of links that each start with a photo (the team index): a grid of
+   cards, photo above the name. Markdown has no markup for this, so the list
+   is recognized by its shape. */
+.prose ul:has(> li > a > img) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: var(--space-5) var(--space-4);
+  list-style: none;
+  padding-left: 0;
+}
+
+.prose ul:has(> li > a > img) > li {
+  margin-top: 0;
+}
+
+.prose ul:has(> li > a > img) a {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.prose ul:has(> li > a > img) img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: top;
+}
