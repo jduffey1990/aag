@@ -8,10 +8,23 @@
 // sequence with the word sequence of the `source` declared in the page's
 // Markdown frontmatter. Site chrome, notices and buttons sit outside that
 // element, so they are excluded by structure, not by an exception list.
+// The one exception: UI text that has to sit between source passages (the
+// request forms' part headings) carries data-carryover-skip. It is left out
+// of the comparison and every skipped string is printed in the report, so
+// nothing is excluded silently. A `verbatim: true` page may not use it.
 //
 // Normalization, applied to both sides:
-//   - strip invisible bidi and zero-width controls
-//     (U+200B-U+200F, U+202A-U+202E, U+2060, U+2066-U+2069, U+FEFF)
+//   - invisible bidi and zero-width controls become a space
+//     (U+200B-U+200F, U+202A-U+202E, U+2060, U+2066-U+2069, U+FEFF).
+//     In these PDFs the marks sit between text runs where the PDF shows a
+//     space, so stripping them would glue words together. A mark inside a
+//     word or just before punctuation splits it instead; those few cases
+//     are rejoined with a sourceFix.
+//   - list markers become whitespace: the PDF bullet glyphs U+25CF and U+2022,
+//     and a lone hyphen that is a whole token at the start of a source line
+//     (a PDF list dash). Pages render real lists, so the marker is not text.
+//     A hyphen inside a word or mid-line prose is kept, and so is the
+//     checkbox glyph U+2345, which is meaningful in the consent forms.
 //   - curly single quotes to ', curly double quotes to "
 //   - any run of whitespace (including no-break space and form feed) is one space
 // Comparison is case-sensitive. Punctuation stays attached to its word.
@@ -42,9 +55,18 @@ const CONTEXT_WORDS = 6;
 
 const INVISIBLE = /[​-‏‪-‮⁠⁦-⁩﻿]/g;
 
+const BULLET_GLYPHS = /[\u25CF\u2022]/g;
+
+// A PDF list dash: a lone hyphen that is a whole token at the start of a line.
+// "well-known", "a - b" mid-line and "-5" are not touched. Must run before
+// whitespace is collapsed, while line starts still exist.
+const LIST_DASH = /^[ \t]*-(?=[ \t]|$)/gm;
+
 export function normalize(text) {
   return text
-    .replace(INVISIBLE, '')
+    .replace(INVISIBLE, ' ')
+    .replace(LIST_DASH, ' ')
+    .replace(BULLET_GLYPHS, ' ') // PDF list markers: the page renders them as <li>, not as text
     .replace(/[‘’‚‛]/g, "'")
     .replace(/[“”„‟]/g, '"')
     .replace(/\s+/gu, ' ')
@@ -123,10 +145,15 @@ function findRegions(node, out = []) {
   return out;
 }
 
-function textOf(node) {
+/** @param {string[]} [skipped] collects the text of [data-carryover-skip] elements */
+function textOf(node, skipped = []) {
   if (node.nodeName === '#text') return node.value;
   if (node.nodeName === '#comment') return '';
-  const inner = (node.childNodes ?? []).map(textOf).join('');
+  if (attr(node, 'data-carryover-skip') !== undefined) {
+    skipped.push(normalize((node.childNodes ?? []).map((child) => textOf(child)).join('')));
+    return ' ';
+  }
+  const inner = (node.childNodes ?? []).map((child) => textOf(child, skipped)).join('');
   return BLOCK.has(node.nodeName) ? ` ${inner} ` : inner;
 }
 
@@ -246,7 +273,11 @@ function main() {
 
     const { text: src, errors } = applyFixes(normalize(sourceText(data.source)), data.sourceFixes ?? []);
     errors.forEach((e) => problems.push(`${url} (${entryPath}): ${e}`));
-    const page = normalize(textOf(regions[0]));
+    const skipped = [];
+    const page = normalize(textOf(regions[0], skipped));
+    if (data.verbatim === true && skipped.length) {
+      problems.push(`${url}: a verbatim page may not exclude text with data-carryover-skip`);
+    }
     const h = hunks(diffWords(words(src), words(page)));
     reports.push({
       url,
@@ -254,6 +285,7 @@ function main() {
       source: data.source,
       verbatim: data.verbatim === true,
       fixes: data.sourceFixes ?? [],
+      excluded: skipped,
       sourceWords: words(src).length,
       pageWords: words(page).length,
       hunks: h,
@@ -279,6 +311,9 @@ function main() {
     console.log(`  source: ${r.source}`);
     console.log(`  mode:   ${r.verbatim ? 'verbatim (differences fail)' : 'report only'}`);
     console.log(`  words:  source ${r.sourceWords}, page ${r.pageWords}`);
+    for (const text of r.excluded) {
+      console.log(`  excluded UI text (data-carryover-skip): "${text}"`);
+    }
     for (const f of r.fixes) {
       console.log(`  source fix: "${f.find}" -> "${f.replace}" (${f.reason})`);
     }

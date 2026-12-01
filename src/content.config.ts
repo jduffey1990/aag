@@ -1,6 +1,7 @@
 import { existsSync } from 'node:fs';
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { CURVE_ACTIONS } from './config/links';
 
 // One collection holds every page, English and Spanish.
 //   src/content/pages/en/<path>.md  ->  /<path>/
@@ -62,6 +63,44 @@ const pages = defineCollection({
           .optional(),
         /** Lead image shown above the page body, path relative to the Markdown file. */
         hero: z.object({ src: image(), alt: z.string().min(1) }).optional(),
+        // The fields below add page parts that are not source text. The route
+        // renders each one outside [data-carryover], so none of them is
+        // compared by the carry-over check.
+        /**
+         * Spanish only. true = the body is a machine translation of the English
+         * entry that no native speaker has checked; the page shows a "draft
+         * translation" notice. Never for medical or legal copy (CLAUDE.md hard
+         * rule 7): src/lib/pages.ts refuses it when the English entry comes
+         * from a PDF.
+         */
+        draftTranslation: z.boolean().optional(),
+        /** true = new copy the owner has not approved; the page shows a "Draft copy, pending approval" notice. */
+        draft: z.boolean().optional(),
+        /** true = list this page's children from src/config/nav.ts as links, in nav order. */
+        sectionLinks: z.boolean().optional(),
+        /**
+         * A YouTube video shown as a play card that links to youtube-nocookie.com
+         * in a new tab. Nothing loads from YouTube until the visitor clicks
+         * (CLAUDE.md hard rule 3).
+         */
+        video: z
+          .object({
+            youtubeId: z.string().regex(/^[A-Za-z0-9_-]{11}$/, 'youtubeId is the 11-character video ID'),
+            title: z.string().min(1),
+          })
+          .optional(),
+        /** A Google Map that loads only when the visitor opens it (CLAUDE.md hard rule 3), with an "Open in Google Maps" link to the practice address. */
+        map: z
+          .object({
+            /** Search query, as the current site's map uses it. */
+            query: z.string().min(1),
+            /** "lat,lng" the map centers on. */
+            center: z.string().regex(/^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/, 'center is "lat,lng"'),
+            zoom: z.number().int().min(1).max(21),
+          })
+          .optional(),
+        /** A Curve link from CURVE_ACTIONS in src/config/links.ts, shown as a button (disabled until live). */
+        curveAction: z.enum(Object.keys(CURVE_ACTIONS) as [keyof typeof CURVE_ACTIONS]).optional(),
       })
       .superRefine((d, ctx) => {
         const fail = (message: string) => ctx.addIssue({ code: z.ZodIssueCode.custom, message });
@@ -70,8 +109,14 @@ const pages = defineCollection({
           if (d.title || d.description || d.source || d.pdf || d.hero || d.verbatim !== undefined || d.sourceFixes.length) {
             fail('a translationPending entry declares only key, lang and translationPending; everything else comes from the English entry');
           }
+          if (d.draftTranslation !== undefined) fail('a page is either translationPending or a draftTranslation, not both');
+          if (d.draft !== undefined || d.sectionLinks !== undefined || d.video || d.map || d.curveAction) {
+            fail('a translationPending entry takes draft, sectionLinks, video, map and curveAction from the English entry');
+          }
           return;
         }
+        if (d.draftTranslation !== undefined && d.lang !== 'es') fail('draftTranslation is only for Spanish entries');
+        if (d.draftTranslation && d.source) fail('a draftTranslation has no source; it is translated from the English entry');
         if (!d.title) fail('title is required');
         if (!d.description) fail('description is required');
         if (d.source && d.verbatim === undefined) fail('verbatim (true or false) is required when source is set');

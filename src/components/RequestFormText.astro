@@ -1,0 +1,26 @@
+---
+// Renders a run of request-form text (src/data/anesthesia-request-forms/types.ts).
+import type { Inline } from '../data/anesthesia-request-forms/types';
+
+interface Props {
+  parts: Inline[];
+}
+
+const { parts } = Astro.props;
+---
+
+{
+  parts.map((part) => {
+    if (typeof part === 'string') return part;
+    const linked = part.href ? <a href={part.href}>{part.text}</a> : part.text;
+    const em = part.em ? <em>{linked}</em> : linked;
+    const strong = part.strong ? <strong>{em}</strong> : em;
+    return part.lang || part.id ? (
+      <span lang={part.lang} id={part.id}>
+        {strong}
+      </span>
+    ) : (
+      strong
+    );
+  })
+}

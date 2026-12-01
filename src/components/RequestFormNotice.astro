@@ -1,0 +1,62 @@
+---
+// Shown above an anesthesia request form, so nobody fills it in before
+// finding out it cannot be sent. Outside [data-carryover]: UI text, not
+// source text.
+import { PRACTICE } from '../config/site';
+import { t, type Lang } from '../i18n/ui';
+import { url } from '../lib/url';
+
+interface Props {
+  lang: Lang;
+  /** The form's PDF, a file name in public/pdfs/. */
+  pdf?: string;
+}
+
+const { lang, pdf } = Astro.props;
+---
+
+<div class="rf-notice" role="note">
+  <p class="rf-notice__title">{t(lang, 'requestForm.notice.title')}</p>
+  <p>
+    {t(lang, 'requestForm.notice.body')}
+    <a href={PRACTICE.phone.href} class="rf-notice__phone">{PRACTICE.phone.display}</a>.
+  </p>
+  {
+    pdf && (
+      <p>
+        <a href={url(`/pdfs/${pdf}`)} download>
+          {t(lang, 'requestForm.notice.download')}
+        </a>
+      </p>
+    )
+  }
+</div>
+
+<style>
+  /* Same look as the translation-pending notice. */
+  .rf-notice {
+    max-width: var(--width-text);
+    margin-bottom: var(--space-5);
+    padding: var(--space-4);
+    background: var(--color-notice-bg);
+    border-left: 4px solid var(--color-notice-border);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 1rem;
+  }
+
+  .rf-notice p {
+    margin: 0;
+  }
+
+  .rf-notice p + p {
+    margin-top: var(--space-2);
+  }
+
+  .rf-notice__title {
+    font-weight: 700;
+  }
+
+  .rf-notice__phone {
+    white-space: nowrap;
+  }
+</style>

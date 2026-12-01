@@ -1,0 +1,125 @@
+---
+// A Google Map of the practice address (frontmatter `map`). CLAUDE.md hard
+// rule 3: nothing is requested from Google until the visitor opens the map.
+// The page ships no iframe. Opening the <details> runs the small inline
+// script below, which creates the iframe from data-map-src. An iframe in the
+// markup, even a lazy one inside a closed <details>, is fetched on page load
+// by browsers with JavaScript off, so it is not used.
+// Without JavaScript the map cannot load; the address and the
+// "Open in Google Maps" link below it still work.
+import { PRACTICE } from '../config/site';
+import { t, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  query: string;
+  center: string;
+  zoom: number;
+}
+
+const { lang, query, center, zoom } = Astro.props;
+const { address: a } = PRACTICE;
+
+// Same embed as the current site's Contact Us page.
+const embed = new URL('https://maps-api-ssl.google.com/maps');
+embed.search = new URLSearchParams({
+  hl: lang === 'es' ? 'es' : 'en-US',
+  ll: center,
+  output: 'embed',
+  q: query,
+  z: String(zoom),
+}).toString();
+
+const open = new URL('https://www.google.com/maps/search/');
+open.search = new URLSearchParams({
+  api: '1',
+  query: `${a.street}, ${a.unit}, ${a.city}, ${a.region} ${a.postalCode}`,
+}).toString();
+---
+
+<figure class="map">
+  <details class="map__toggle">
+    <summary class="button button--secondary">
+      <span>{t(lang, 'map.show')}</span>
+      <span class="map__hint">{t(lang, 'map.showHint')}</span>
+    </summary>
+    <div class="map__frame" data-map-src={embed.href} data-map-title={t(lang, 'map.title')}></div>
+  </details>
+  <figcaption class="map__caption">
+    <address>
+      {a.street}<br />
+      {a.unit}<br />
+      {a.city}, {a.region} {a.postalCode}
+    </address>
+    <a class="button button--secondary" href={open.href}>{t(lang, 'map.open')}</a>
+  </figcaption>
+</figure>
+
+<script is:inline>
+  document.querySelectorAll('.map__toggle').forEach((details) => {
+    details.addEventListener('toggle', () => {
+      const frame = details.querySelector('.map__frame');
+      if (!details.open || frame.querySelector('iframe')) return;
+      const iframe = document.createElement('iframe');
+      iframe.src = frame.dataset.mapSrc;
+      iframe.title = frame.dataset.mapTitle;
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.append(iframe);
+    });
+  });
+</script>
+
+<style>
+  .map {
+    max-width: var(--width-text);
+    margin: var(--space-6) 0 0;
+  }
+
+  .map__toggle summary {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .map__toggle summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .map__hint {
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--color-muted);
+  }
+
+  /* Fixed box so the late-loading map never shifts the page. */
+  .map__frame {
+    margin-top: var(--space-4);
+    aspect-ratio: 4 / 3;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--color-surface);
+  }
+
+  .map__frame :global(iframe) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .map__caption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    margin-top: var(--space-4);
+  }
+
+  .map__caption address {
+    font-style: normal;
+  }
+</style>

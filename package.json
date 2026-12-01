@@ -12,7 +12,8 @@
     "preview": "astro preview",
     "check": "astro check",
     "check:carryover": "node scripts/check-carryover.mjs",
-    "check:links": "node scripts/check-links.mjs"
+    "check:links": "node scripts/check-links.mjs",
+    "check:flowchart": "node scripts/check-flowchart.mjs"
   },
   "dependencies": {
     "astro": "5.18.2"

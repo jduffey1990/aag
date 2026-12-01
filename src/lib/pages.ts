@@ -5,6 +5,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { NAV, flattenNav, type NavItem } from '../config/nav';
 import { pageLabel, type Lang } from '../i18n/ui';
+import { url } from './url';
 
 export type PageEntry = CollectionEntry<'pages'>;
 
@@ -105,6 +106,16 @@ async function loadSite(): Promise<Site> {
       }
     }
 
+    // Hard rule 7: medical and legal copy is never machine-translated. All of
+    // it comes from the practice's PDFs, so a PDF-sourced English page may
+    // only pair with the practice's own Spanish text or a pending page.
+    if (es.data.draftTranslation && (en.data.pdf || en.data.source?.startsWith('reference/assets/pdf-text/'))) {
+      throw new Error(
+        `${es.filePath}: draftTranslation is not allowed here. ${en.filePath} is medical or legal copy ` +
+          'from a PDF, which is never machine-translated. Use `translationPending: true`.',
+      );
+    }
+
     const pending = es.data.translationPending;
     // Schema guarantees title/description on every entry that is not pending.
     pages.push(
@@ -166,4 +177,27 @@ export function breadcrumbsFor(path: string, lang: Lang): Crumb[] {
     .filter((item: NavItem) => item !== home && path !== item.path[lang] && path.startsWith(item.path[lang]))
     .sort((a, b) => a.path[lang].length - b.path[lang].length);
   return [home, ...ancestors].map((item) => ({ label: pageLabel(lang, item.key), path: item.path[lang] }));
+}
+
+/**
+ * Points the internal links of a rendered Markdown body at the Spanish URL of
+ * the same page, so a Spanish visitor on a translation-pending page (whose
+ * body is the English entry) stays under /es/. Driven by the built pages: an
+ * href that is not the English path of a page with a Spanish counterpart
+ * (external, asset, already Spanish) is left alone. Query and hash are kept.
+ * Markdown is compiled once per entry, so this has to run per route at render
+ * time; the `components` prop does not apply to plain .md.
+ */
+export async function localizeLinks(html: string): Promise<string> {
+  const { pages } = await getSite();
+  const spanishByEnglish = new Map<string, string>();
+  for (const en of pages.filter((p) => p.lang === 'en')) {
+    const es = pages.find((p) => p.lang === 'es' && p.key === en.key);
+    if (es) spanishByEnglish.set(url(en.path), url(es.path));
+  }
+  return html.replace(/(<a\b[^>]*?\shref=")([^"]*)(")/g, (match, open: string, href: string, close: string) => {
+    const [path = '', rest = ''] = href.split(/(?=[?#])/);
+    const spanish = spanishByEnglish.get(path);
+    return spanish ? `${open}${spanish}${rest}${close}` : match;
+  });
 }

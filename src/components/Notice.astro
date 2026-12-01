@@ -1,0 +1,36 @@
+---
+// A highlighted note above a page's content: a bold title and one sentence.
+// Same look as TranslationPendingNotice, which predates it.
+interface Props {
+  title: string;
+  body: string;
+}
+
+const { title, body } = Astro.props;
+---
+
+<div class="notice" role="note">
+  <p class="notice__title">{title}</p>
+  <p>{body}</p>
+</div>
+
+<style>
+  .notice {
+    max-width: var(--width-text);
+    margin-bottom: var(--space-5);
+    padding: var(--space-4);
+    background: var(--color-notice-bg);
+    border-left: 4px solid var(--color-notice-border);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 1rem;
+  }
+
+  .notice p {
+    margin: 0;
+  }
+
+  .notice__title {
+    font-weight: 700;
+    margin-bottom: var(--space-1) !important;
+  }
+</style>

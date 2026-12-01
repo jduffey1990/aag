@@ -1,0 +1,36 @@
+---
+// Interactive parts of the few pages that are more than Markdown, placed at
+// three points of the page template ([...path].astro):
+//   before  above the [data-carryover] element (notices)
+//   inside  inside it, after the Markdown body (source text only)
+//   after   below it (buttons and other UI)
+// Keyed by page key, so a page renders the same widget on /es/ when its
+// translation is pending.
+import { FORM_2026 } from '../data/anesthesia-request-forms/form-2026';
+import { FORM_2027 } from '../data/anesthesia-request-forms/form-2027';
+import type { RequestFormData } from '../data/anesthesia-request-forms/types';
+import { pageLabel } from '../i18n/ui';
+import type { ResolvedPage } from '../lib/pages';
+import RequestForm from './RequestForm.astro';
+import RequestFormNotice from './RequestFormNotice.astro';
+import RequestFormSubmit from './RequestFormSubmit.astro';
+import SickChildFlowchart from './SickChildFlowchart.astro';
+
+interface Props {
+  at: 'before' | 'inside' | 'after';
+  page: ResolvedPage;
+}
+
+const { at, page } = Astro.props;
+
+const REQUEST_FORMS: Record<string, RequestFormData> = {
+  'anesthesia-request-form-2026': FORM_2026,
+  'anesthesia-request-form-2027': FORM_2027,
+};
+const form = REQUEST_FORMS[page.key];
+---
+
+{form && at === 'before' && <RequestFormNotice lang={page.lang} pdf={page.content.data.pdf} />}
+{form && at === 'inside' && <RequestForm form={form} label={pageLabel(page.lang, page.key)} lang={page.lang} />}
+{form && at === 'after' && <RequestFormSubmit lang={page.lang} formId={form.id} />}
+{page.key === 'sick-child-flowchart' && at === 'after' && <SickChildFlowchart lang={page.lang} />}
