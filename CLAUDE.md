@@ -183,7 +183,7 @@ The PDFs are in `reference/assets/pdfs/` and their extracted text is in `referen
    Medical and legal pages must match word for word, and any difference is listed for Jordan.
 5. The "what happens next" page (built 2026-12-01, wording not yet approved).
    It has no source copy, so its short connective text is marked as a draft for Jordan to approve.
-6. Deploy the preview to GitHub Pages.
+6. Deploy the preview to GitHub Pages (workflow added 2026-12-01: `.github/workflows/deploy-preview.yml` builds, runs every check and publishes on each push to `main`; needs Pages switched on once in the repo settings with source "GitHub Actions").
    Jordan pushes.
 
 ## Handover (later, not prototype work)
