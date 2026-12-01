@@ -29,7 +29,12 @@ It does not have its own clinic for patients to visit.
   The preview is a project site served under a sub-path, so set Astro's `site` and `base` in one place and build every internal link from `base`.
   The sub-path goes away at launch.
 - Every preview page carries a `noindex` robots meta tag so the preview does not compete with the live site in search.
-- Commands: fill in after scaffolding (`npm run dev`, `npm run build`).
+- Astro 5.18.2 on Node 20.19 or later.
+  Before launch, move to Node 22.23.4 or later and Astro 7.4.7 or later, which clears the `npm audit` advisories.
+- Commands: `npm run dev`, `npm run build`, `npm run preview` (serves http://localhost:4321/aag/), `npm run check` (types).
+- After a build: `npm run check:carryover` (word-for-word check against the source text) and `npm run check:links` (add `--allow-missing-pages` via `node scripts/check-links.mjs` while pages are still unbuilt).
+- One Markdown file per page per language in `src/content/pages/<lang>/<path>.md`, where `<path>` matches the page's entry in `src/config/nav.ts`.
+  The body starts with the source's own title as its single `#` heading.
 
 ## Orchestration
 
