@@ -1,0 +1,27 @@
+{
+  "name": "aag-site",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": "^20.19.1 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "check:carryover": "node scripts/check-carryover.mjs",
+    "check:links": "node scripts/check-links.mjs"
+  },
+  "dependencies": {
+    "astro": "5.18.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "20.19.43",
+    "parse5": "8.1.1",
+    "typescript": "5.9.3",
+    "yaml": "2.9.1"
+  }
+}

@@ -1,0 +1,83 @@
+---
+// Every page, in both languages, comes from the `pages` collection.
+// The body is wrapped in [data-carryover]: the carry-over check compares
+// only what is inside it against the page's source, so nothing else
+// (navigation, notices, buttons) may go inside it.
+import { Image } from 'astro:assets';
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import HomeLinks from '../components/HomeLinks.astro';
+import PdfDownload from '../components/PdfDownload.astro';
+import TranslationPendingNotice from '../components/TranslationPendingNotice.astro';
+import { assertSingleLeadingH1, breadcrumbsFor, getSite, type ResolvedPage } from '../lib/pages';
+import { practiceJsonLd } from '../lib/structured-data';
+
+export async function getStaticPaths() {
+  const { pages } = await getSite();
+  return pages.map((page) => ({
+    params: { path: page.path === '/' ? undefined : page.path.slice(1, -1) },
+    props: { page },
+  }));
+}
+
+interface Props {
+  page: ResolvedPage;
+}
+
+const { page } = Astro.props;
+const { Content, headings } = await render(page.content);
+assertSingleLeadingH1(page, headings);
+
+const isHome = page.key === 'home';
+const { hero, pdf } = page.content.data;
+---
+
+<BaseLayout
+  lang={page.lang}
+  title={page.title}
+  description={page.description}
+  path={page.path}
+  alternatePath={page.alternatePath}
+  jsonLd={isHome ? practiceJsonLd(page.path, Astro.site) : undefined}
+>
+  <div class="wrap">
+    <div class="column">
+      <Breadcrumb lang={page.lang} crumbs={breadcrumbsFor(page.path, page.lang)} />
+      {page.translationPending && <TranslationPendingNotice />}
+      <div
+        class="page-content"
+        data-carryover
+        data-entry={page.content.filePath}
+        lang={page.contentLang !== page.lang ? page.contentLang : undefined}
+      >
+        {
+          hero && (
+            <Image
+              class="hero"
+              src={hero.src}
+              alt={hero.alt}
+              widths={[480, 800, 1344]}
+              sizes="(min-width: 46rem) 42rem, calc(100vw - 2rem)"
+              loading="eager"
+              fetchpriority="high"
+            />
+          )
+        }
+        <div class="prose">
+          <Content />
+        </div>
+      </div>
+      {pdf && <PdfDownload lang={page.lang} file={pdf} />}
+      {isHome && <HomeLinks lang={page.lang} />}
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .hero {
+    width: 100%;
+    max-width: var(--width-text);
+    margin-bottom: var(--space-5);
+  }
+</style>

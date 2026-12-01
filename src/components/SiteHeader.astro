@@ -1,0 +1,350 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/images/logo.png';
+import NavList from './NavList.astro';
+import { NAV } from '../config/nav';
+import { PRACTICE } from '../config/site';
+import { LANG_NAMES, otherLang, t, type Lang } from '../i18n/ui';
+import { url } from '../lib/url';
+
+interface Props {
+  lang: Lang;
+  path: string;
+  alternatePath: string;
+}
+
+const { lang, path, alternatePath } = Astro.props;
+const other = otherLang(lang);
+---
+
+<header class="site-header">
+  <div class="utility">
+    <div class="wrap utility__inner">
+      <a class="utility__link" href={PRACTICE.phone.href}>
+        <svg class="utility__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+          <path
+            fill="currentColor"
+            d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"
+          ></path>
+        </svg>
+        <span>{t(lang, 'site.call')} {PRACTICE.phone.display}</span>
+      </a>
+      <a class="utility__link" href={url(alternatePath)} hreflang={other} lang={other}>
+        {LANG_NAMES[other]}
+      </a>
+    </div>
+  </div>
+
+  <div class="wrap bar">
+    <a class="brand" href={url(NAV[0]!.path[lang])}>
+      <Image src={logo} alt={t(lang, 'site.homeLink')} width={115} densities={[1, 2]} loading="eager" />
+    </a>
+
+    <nav class="nav-desktop" aria-label={t(lang, 'nav.main')}>
+      <NavList items={NAV} lang={lang} path={path} class="nav-desktop__list" />
+    </nav>
+
+    <!-- Works without JavaScript: <details> opens and closes natively. -->
+    <details class="nav-mobile">
+      <summary class="nav-mobile__toggle">
+        <span class="nav-mobile__bars" aria-hidden="true"></span>
+        {t(lang, 'nav.menu')}
+      </summary>
+      <nav class="nav-mobile__panel" aria-label={t(lang, 'nav.main')}>
+        <NavList items={NAV} lang={lang} path={path} class="nav-mobile__list" />
+      </nav>
+    </details>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: relative;
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-bg);
+  }
+
+  /* Phone and language: the two things an anxious visitor may need first. */
+  .utility {
+    background: var(--color-surface);
+    font-size: 1rem;
+  }
+
+  .utility__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-4);
+  }
+
+  .utility__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 2.75rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--color-heading);
+  }
+
+  .utility__link:hover span,
+  .utility__link:last-child:hover {
+    text-decoration: underline;
+  }
+
+  .utility__icon {
+    color: var(--color-accent);
+    flex: none;
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    min-height: 4.5rem;
+    padding-block: var(--space-2);
+  }
+
+  .brand {
+    display: block;
+    flex: none;
+    border-radius: var(--radius);
+  }
+
+  .brand img {
+    width: 115px;
+    height: auto;
+  }
+
+  /* Mobile menu */
+  .nav-mobile__toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-4);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius);
+    color: var(--color-accent);
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+  }
+
+  .nav-mobile__toggle::-webkit-details-marker {
+    display: none;
+  }
+
+  .nav-mobile[open] .nav-mobile__toggle {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  /* Three bars that become a cross when the menu is open. */
+  .nav-mobile__bars,
+  .nav-mobile__bars::before,
+  .nav-mobile__bars::after {
+    display: block;
+    width: 1.125rem;
+    height: 2px;
+    background: currentColor;
+    border-radius: 1px;
+  }
+
+  .nav-mobile__bars {
+    position: relative;
+  }
+
+  .nav-mobile__bars::before,
+  .nav-mobile__bars::after {
+    content: '';
+    position: absolute;
+    left: 0;
+  }
+
+  .nav-mobile__bars::before {
+    top: -6px;
+  }
+
+  .nav-mobile__bars::after {
+    top: 6px;
+  }
+
+  .nav-mobile[open] .nav-mobile__bars {
+    background: transparent;
+  }
+
+  .nav-mobile[open] .nav-mobile__bars::before {
+    top: 0;
+    transform: rotate(45deg);
+  }
+
+  .nav-mobile[open] .nav-mobile__bars::after {
+    top: 0;
+    transform: rotate(-45deg);
+  }
+
+  .nav-mobile__panel {
+    position: absolute;
+    z-index: 20;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: 0 12px 24px rgb(20 49 63 / 0.12);
+    padding: var(--space-2) var(--gutter) var(--space-5);
+  }
+
+  .nav-mobile__panel :global(ul) {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-mobile__panel :global(a) {
+    display: flex;
+    align-items: center;
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius);
+    color: var(--color-heading);
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+  }
+
+  .nav-mobile__panel :global(.nav-mobile__list > li + li) {
+    border-top: 1px solid var(--color-border);
+  }
+
+  .nav-mobile__panel :global(.submenu) {
+    padding-left: var(--space-4);
+    padding-bottom: var(--space-2);
+  }
+
+  .nav-mobile__panel :global(.submenu a) {
+    font-weight: 400;
+    min-height: 2.75rem;
+  }
+
+  .nav-mobile__panel :global(a:hover) {
+    background: var(--color-surface);
+  }
+
+  .nav-mobile__panel :global(a[aria-current='page']) {
+    background: var(--color-accent-soft);
+    box-shadow: inset 4px 0 0 var(--color-accent);
+  }
+
+  /* Desktop bar */
+  .nav-desktop {
+    display: none;
+  }
+
+  @media (min-width: 60rem) {
+    .nav-mobile {
+      display: none;
+    }
+
+    .nav-desktop {
+      display: block;
+    }
+
+    .nav-desktop :global(ul) {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-desktop :global(.nav-desktop__list) {
+      display: flex;
+      gap: var(--space-1);
+    }
+
+    .nav-desktop :global(.nav-desktop__list > li) {
+      position: relative;
+    }
+
+    .nav-desktop :global(.nav-desktop__list > li > a) {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-height: var(--tap);
+      padding: var(--space-2) var(--space-3);
+      border-radius: var(--radius);
+      color: var(--color-heading);
+      font-weight: 600;
+      font-size: 1.0625rem;
+      text-decoration: none;
+    }
+
+    .nav-desktop :global(.has-children > a::after) {
+      content: '';
+      width: 0.4rem;
+      height: 0.4rem;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: translateY(-25%) rotate(45deg);
+    }
+
+    .nav-desktop :global(.nav-desktop__list > li > a:hover) {
+      background: var(--color-surface);
+    }
+
+    .nav-desktop :global(.nav-desktop__list > li > a[aria-current='page']),
+    .nav-desktop :global(.nav-desktop__list > li > a.in-section) {
+      box-shadow: inset 0 -3px 0 var(--color-accent);
+      border-radius: var(--radius) var(--radius) 0 0;
+    }
+
+    /* Dropdown: opens on hover and when keyboard focus is inside it. */
+    .nav-desktop :global(.submenu) {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      top: 100%;
+      left: 0;
+      min-width: 19rem;
+      padding: var(--space-2);
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      box-shadow: 0 12px 24px rgb(20 49 63 / 0.14);
+    }
+
+    .nav-desktop :global(.has-children:last-child .submenu),
+    .nav-desktop :global(.has-children:nth-last-child(2) .submenu) {
+      left: auto;
+      right: 0;
+    }
+
+    .nav-desktop :global(.has-children:hover > .submenu),
+    .nav-desktop :global(.has-children:focus-within > .submenu) {
+      display: block;
+    }
+
+    .nav-desktop :global(.submenu a) {
+      display: flex;
+      align-items: center;
+      min-height: 2.75rem;
+      padding: var(--space-2) var(--space-3);
+      border-radius: calc(var(--radius) - 2px);
+      color: var(--color-heading);
+      font-size: 1rem;
+      line-height: 1.3;
+      text-decoration: none;
+    }
+
+    .nav-desktop :global(.submenu a:hover) {
+      background: var(--color-surface);
+    }
+
+    .nav-desktop :global(.submenu a[aria-current='page']) {
+      background: var(--color-accent-soft);
+      font-weight: 600;
+    }
+  }
+</style>

@@ -1,0 +1,51 @@
+---
+// The one page shell: head, skip link, header, main, footer.
+import '../styles/global.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { PRACTICE } from '../config/site';
+import { otherLang, t, type Lang } from '../i18n/ui';
+import { absoluteUrl, url } from '../lib/url';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** URL path without the deploy base. */
+  path: string;
+  /** The same page in the other language, without the deploy base. */
+  alternatePath: string;
+  /** Structured data for this page, serialized as JSON-LD. */
+  jsonLd?: Record<string, unknown>;
+}
+
+const { lang, title, description, path, alternatePath, jsonLd } = Astro.props;
+const fullTitle = title === PRACTICE.name ? title : `${title} | ${PRACTICE.name}`;
+const alternates = [
+  { lang, href: absoluteUrl(path, Astro.site) },
+  { lang: otherLang(lang), href: absoluteUrl(alternatePath, Astro.site) },
+];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <!-- Preview build: keep it out of search results so it never competes with the live site. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/png" href={url('/favicon.png')} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href} />)}
+    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t(lang, 'site.skipLink')}</a>
+    <SiteHeader lang={lang} path={path} alternatePath={alternatePath} />
+    <main id="main" class="main" tabindex="-1">
+      <slot />
+    </main>
+    <SiteFooter lang={lang} />
+  </body>
+</html>
