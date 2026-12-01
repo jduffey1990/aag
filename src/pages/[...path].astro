@@ -40,7 +40,7 @@ assertSingleLeadingH1(page, headings);
 
 const isHome = page.key === 'home';
 const { hero, pdf } = page.content.data;
-const { draft, sectionLinks, video, map, curveAction } = page.content.data;
+const { draft, draftTranslation, sectionLinks, video, map, curveAction } = page.content.data;
 ---
 
 <BaseLayout
@@ -55,6 +55,14 @@ const { draft, sectionLinks, video, map, curveAction } = page.content.data;
     <div class="column">
       <Breadcrumb lang={page.lang} crumbs={breadcrumbsFor(page.path, page.lang)} />
       {page.translationPending && <TranslationPendingNotice />}
+      {
+        draftTranslation && (
+          <Notice
+            title={t(page.lang, 'notice.draftTranslation.title')}
+            body={t(page.lang, 'notice.draftTranslation.body')}
+          />
+        )
+      }
       {draft && <Notice title={t(page.lang, 'notice.draft.title')} body={t(page.lang, 'notice.draft.body')} />}
       <PageWidget at="before" page={page} />
       <div

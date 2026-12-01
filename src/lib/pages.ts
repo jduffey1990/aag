@@ -106,6 +106,16 @@ async function loadSite(): Promise<Site> {
       }
     }
 
+    // Hard rule 7: medical and legal copy is never machine-translated. All of
+    // it comes from the practice's PDFs, so a PDF-sourced English page may
+    // only pair with the practice's own Spanish text or a pending page.
+    if (es.data.draftTranslation && (en.data.pdf || en.data.source?.startsWith('reference/assets/pdf-text/'))) {
+      throw new Error(
+        `${es.filePath}: draftTranslation is not allowed here. ${en.filePath} is medical or legal copy ` +
+          'from a PDF, which is never machine-translated. Use `translationPending: true`.',
+      );
+    }
+
     const pending = es.data.translationPending;
     // Schema guarantees title/description on every entry that is not pending.
     pages.push(

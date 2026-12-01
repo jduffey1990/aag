@@ -66,6 +66,14 @@ const pages = defineCollection({
         // The fields below add page parts that are not source text. The route
         // renders each one outside [data-carryover], so none of them is
         // compared by the carry-over check.
+        /**
+         * Spanish only. true = the body is a machine translation of the English
+         * entry that no native speaker has checked; the page shows a "draft
+         * translation" notice. Never for medical or legal copy (CLAUDE.md hard
+         * rule 7): src/lib/pages.ts refuses it when the English entry comes
+         * from a PDF.
+         */
+        draftTranslation: z.boolean().optional(),
         /** true = new copy the owner has not approved; the page shows a "Draft copy, pending approval" notice. */
         draft: z.boolean().optional(),
         /** true = list this page's children from src/config/nav.ts as links, in nav order. */
@@ -101,11 +109,14 @@ const pages = defineCollection({
           if (d.title || d.description || d.source || d.pdf || d.hero || d.verbatim !== undefined || d.sourceFixes.length) {
             fail('a translationPending entry declares only key, lang and translationPending; everything else comes from the English entry');
           }
+          if (d.draftTranslation !== undefined) fail('a page is either translationPending or a draftTranslation, not both');
           if (d.draft !== undefined || d.sectionLinks !== undefined || d.video || d.map || d.curveAction) {
             fail('a translationPending entry takes draft, sectionLinks, video, map and curveAction from the English entry');
           }
           return;
         }
+        if (d.draftTranslation !== undefined && d.lang !== 'es') fail('draftTranslation is only for Spanish entries');
+        if (d.draftTranslation && d.source) fail('a draftTranslation has no source; it is translated from the English entry');
         if (!d.title) fail('title is required');
         if (!d.description) fail('description is required');
         if (d.source && d.verbatim === undefined) fail('verbatim (true or false) is required when source is set');

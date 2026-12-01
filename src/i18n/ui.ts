@@ -46,6 +46,9 @@ const en = {
   // Page parts declared in frontmatter (src/content.config.ts).
   'notice.draft.title': 'Draft copy, pending approval',
   'notice.draft.body': 'The practice has not yet approved the wording on this page.',
+  'notice.draftTranslation.title': 'Draft translation, pending review',
+  'notice.draftTranslation.body':
+    'This page was translated from English by machine. The practice has not yet reviewed it.',
   'nav.inThisSection': 'In this section',
   'video.newTab': 'Opens on YouTube in a new tab',
   'map.title': 'Google Map showing our address',
@@ -119,6 +122,9 @@ const es: Record<UiKey, string> = {
 
   'notice.draft.title': 'Borrador, pendiente de aprobación',
   'notice.draft.body': 'El consultorio aún no ha aprobado el texto de esta página.',
+  'notice.draftTranslation.title': 'Traducción en borrador, pendiente de revisión',
+  'notice.draftTranslation.body':
+    'Esta página es una traducción automática del inglés. El consultorio aún no la ha revisado.',
   'nav.inThisSection': 'En esta sección',
   'video.newTab': 'Se abre en YouTube en una pestaña nueva',
   'map.title': 'Mapa de Google con nuestra dirección',
